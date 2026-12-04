@@ -1,0 +1,13 @@
+{
+  "name": "shutter-study",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Row-timed virtual shutter workbench with a calibration panel for recovering readout settings from 96x48 grayscale practice PNGs.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-reporter=tap",
+    "practice": "node tools/make-practice.mjs",
+    "report": "node tools/calibrate-report.mjs",
+    "serve": "python3 -m http.server 21395 --bind 127.0.0.1"
+  }
+}

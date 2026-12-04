@@ -1,0 +1,141 @@
+{
+  "kind": "shutter-study/practice-manifest",
+  "sensor": {
+    "width": 96,
+    "height": 48,
+    "bitDepth": 8,
+    "colorType": "grayscale"
+  },
+  "generator": "tools/make-practice.mjs -> src/frame.mjs (develop) + src/raster.mjs (gray)",
+  "candidates": {
+    "directions": [
+      "global",
+      "down",
+      "up"
+    ],
+    "startsMs": [
+      0,
+      1,
+      2
+    ],
+    "rowIntervalsMs": [
+      0.25,
+      0.375,
+      0.5
+    ],
+    "exposuresMs": [
+      2,
+      4,
+      6
+    ],
+    "toleranceGrayCodes": 1
+  },
+  "sheets": [
+    {
+      "id": "A",
+      "label": "A — slow bar",
+      "file": "practice/A.png",
+      "role": "screen",
+      "bytes": 317,
+      "scene": {
+        "left": 20.1,
+        "speed": 0.035,
+        "barWidth": 4
+      },
+      "readRows": [
+        0,
+        5,
+        12,
+        22,
+        33,
+        47
+      ],
+      "capture": {
+        "mode": "up",
+        "start": 1,
+        "stride": 0.375,
+        "exposure": 4
+      },
+      "note": "Upward scroll, opens at 1 ms, 0.375 ms row interval, 4 ms exposure."
+    },
+    {
+      "id": "B",
+      "label": "B — fast reverse bar",
+      "file": "practice/B.png",
+      "role": "screen",
+      "bytes": 469,
+      "scene": {
+        "left": 29,
+        "speed": -1.65,
+        "barWidth": 3.5
+      },
+      "readRows": [
+        0,
+        5,
+        13,
+        23,
+        35,
+        47
+      ],
+      "capture": {
+        "mode": "up",
+        "start": 1,
+        "stride": 0.375,
+        "exposure": 4
+      },
+      "note": "Same forgotten readout as A; the fast negative speed separates candidates A cannot."
+    },
+    {
+      "id": "C",
+      "label": "C — held-out check",
+      "file": "practice/C.png",
+      "role": "verify",
+      "bytes": 690,
+      "scene": {
+        "left": 24,
+        "speed": 1.3,
+        "barWidth": 5
+      },
+      "readRows": [
+        1,
+        8,
+        21,
+        36,
+        46
+      ],
+      "capture": {
+        "mode": "up",
+        "start": 1,
+        "stride": 0.375,
+        "exposure": 4
+      },
+      "note": "Independent validation sheet: checked only after A+B leave one setting."
+    },
+    {
+      "id": "Cdown",
+      "label": "C↓ — conflict variant",
+      "file": "practice/C-down.png",
+      "role": "verify",
+      "bytes": 688,
+      "scene": {
+        "left": 24,
+        "speed": 1.3,
+        "barWidth": 5
+      },
+      "readRows": [
+        1,
+        8,
+        21,
+        36,
+        46
+      ],
+      "capture": {
+        "mode": "down",
+        "start": 1,
+        "stride": 0.375,
+        "exposure": 4
+      },
+      "note": "The C bar re-shot with top-to-bottom rolling: the correct up-readout must fail it."
+    }
+  ]
+}

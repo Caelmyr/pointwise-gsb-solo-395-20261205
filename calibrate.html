@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shutter Study — Calibration panel</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="calibrate.css">
+</head>
+<body>
+<main class="cal-main">
+  <header class="cal-header">
+    <div>
+      <h1>Calibration panel</h1>
+      <p>Hand over the two calibration PNGs, each moving bar’s actual width / start / signed speed and the original rows to read. Every candidate is rendered with the workbench’s own exposure integration and compared pixel-by-pixel against the native 8-bit grayscale — no display scaling, no interpolation.</p>
+    </div>
+    <a class="top-link" href="index.html">← Back to the workbench</a>
+  </header>
+
+  <section class="panel cal-section" aria-labelledby="practice-title">
+    <div class="section-head"><h2 id="practice-title">1 · Practice PNG set</h2><span class="hint">sensor 96 × 48 · native 8-bit gray</span></div>
+    <p class="section-note">Generate and download the exercise PNGs produced by the original workbench model, or load the staged A → A+B → A+B+C workflow. Your own grayscale PNGs can be imported too: their real decoded pixels are compared.</p>
+    <div class="practice-grid">
+      <div class="practice-group">
+        <h3>Generate &amp; download</h3>
+        <div class="btn-row" id="download-buttons">
+          <button type="button" data-download="A">Download A.png</button>
+          <button type="button" data-download="B">Download B.png</button>
+          <button type="button" data-download="C">Download C.png</button>
+          <button type="button" data-download="Cdown">Download C-down.png · conflict</button>
+          <button type="button" id="download-all" class="primary">Download all four</button>
+        </div>
+        <p class="micro">A, B and C are shot Rolling ↑, opening at 1 ms, row interval 0.375 ms, exposure 4 ms. A: width 4, x20.1, +0.035 px/ms. B: width 3.5, x29, −1.65. C: width 5, x24, +1.3. C-down re-shoots the C bar as Rolling ↓.</p>
+      </div>
+      <div class="practice-group">
+        <h3>Load into the panel</h3>
+        <div class="btn-row">
+          <button type="button" data-stage="A">Stage 1 · read A only</button>
+          <button type="button" data-stage="AB">Stage 2 · add B</button>
+          <button type="button" data-stage="ABC" class="primary">Stage 3 · A + B + C</button>
+          <button type="button" data-practice-add="Cdown">Add conflict C↓</button>
+        </div>
+        <div class="btn-row">
+          <label class="file-btn">Import your PNG(s)<input id="png-import" type="file" accept="image/png,image/jpeg,image/webp" multiple hidden></label>
+          <button type="button" id="clear-all">Clear sheets</button>
+        </div>
+        <p class="micro">Files are decoded with the browser’s real PNG decoder and must be exactly 96 × 48; the preview canvas is display-only and never participates in the comparison.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel cal-section" aria-labelledby="cand-title">
+    <div class="section-head"><h2 id="cand-title">2 · Candidate readout list</h2><span class="hint" id="candidate-count"></span></div>
+    <form id="candidate-form" class="candidate-grid" autocomplete="off">
+      <fieldset class="cand-field full">
+        <legend>Readout directions to try</legend>
+        <label class="check"><input type="checkbox" name="mode" value="global" checked> Global</label>
+        <label class="check"><input type="checkbox" name="mode" value="down" checked> Rolling ↓</label>
+        <label class="check"><input type="checkbox" name="mode" value="up" checked> Rolling ↑</label>
+      </fieldset>
+      <label class="cand-field"><span>Opening times · start (ms), comma list</span><input id="opt-starts" type="text" value="0, 1, 2" inputmode="decimal" spellcheck="false"></label>
+      <label class="cand-field"><span>Row intervals (ms)</span><input id="opt-strides" type="text" value="0.25, 0.375, 0.5" inputmode="decimal" spellcheck="false"></label>
+      <label class="cand-field"><span>Exposure lengths (ms)</span><input id="opt-exposures" type="text" value="2, 4, 6" inputmode="decimal" spellcheck="false"></label>
+      <label class="cand-field"><span>Per-pixel tolerance (gray codes)</span><input id="opt-tolerance" type="number" min="0" max="255" step="1" value="1"></label>
+    </form>
+    <p class="micro">The grid is the Cartesian product of these lists. A candidate survives only when <strong>every selected original row of every calibration sheet</strong> has maximum per-pixel absolute code difference ≤ the tolerance. Validation sheets never enter this filter.</p>
+  </section>
+
+  <section class="panel cal-section" aria-labelledby="sheets-title">
+    <div class="section-head"><h2 id="sheets-title">3 · Sheets: bar parameters &amp; original rows</h2><span class="hint" id="sheet-count"></span></div>
+    <div id="sheet-list" class="sheet-list"></div>
+    <div id="sheets-empty" class="empty-note">No sheets loaded. Pick <strong>Stage 1 · read A only</strong> above (or import PNG files), then add B to see which A-only sets it separates.</div>
+  </section>
+
+  <section class="panel cal-section" aria-labelledby="screen-title">
+    <div class="section-head"><h2 id="screen-title">4 · Screening result</h2><span class="hint fingerprint" id="fp-line"></span></div>
+    <p class="micro">Expected pixels are computed by the original workbench exposure path and quantized with the same <code>Math.round(clamp(v)·255)</code> mapping as the workbench’s PNG export, so comparison is integer gray-code vs. the PNG’s stored 8-bit codes on the native rows.</p>
+    <div id="verdict" class="verdict" role="status" aria-live="polite"></div>
+    <div id="survivors" class="survivor-list"></div>
+    <details class="ledger-details" open>
+      <summary>Candidate ledger — all <span id="ledger-count">0</span> sets · click a row to focus its per-row tables</summary>
+      <div class="ledger-scroll"><table id="ledger-table" class="ledger-table"></table></div>
+    </details>
+  </section>
+
+  <section class="panel cal-section apply-section" aria-labelledby="apply-title">
+    <div class="section-head"><h2 id="apply-title">5 · Held-out C check &amp; apply</h2></div>
+    <div id="check-panel"></div>
+    <div class="apply-row">
+      <button type="button" id="apply-btn" class="primary apply-btn" disabled>Apply the unique readout to the workbench →</button>
+      <div class="store">
+        <button type="button" id="save-study">Save study</button>
+        <button type="button" id="open-study">Open saved</button>
+        <button type="button" id="export-study">Export JSON</button>
+        <label class="file-btn">Import JSON<input id="study-import" type="file" accept="application/json,.json" hidden></label>
+      </div>
+    </div>
+    <p id="cal-status" class="cal-status" role="status"></p>
+    <p class="micro">Apply writes the four readout parameters and returns to <code>index.html?applied=1</code>, where the original workbench fills and develops a frame with them. C never re-configures the search; a conflict blocks applying and never replaces the workbench setup. Changing a source image, scene, read rows or candidate list recomputes the gate — an old pass can never be applied.</p>
+  </section>
+</main>
+<script type="module" src="src/calibrate/calibrate.mjs"></script>
+</body>
+</html>
