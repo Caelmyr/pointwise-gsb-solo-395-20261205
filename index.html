@@ -1,15 +1,22 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shutter Study</title><link rel="stylesheet" href="style.css"></head>
-<body><main><header><h1>Shutter Study</h1><p>Develop a moving calibration bar with global or rolling exposure.</p></header>
-<div class="workbench"><section class="panel view" aria-labelledby="image-title"><div class="title"><h2 id="image-title">Sensor image</h2><span>96 × 48 px</span></div>
+<body><main><header><h1>Shutter Study</h1><p>Develop a moving calibration bar with global, rolling or flash illumination.</p></header>
+<div class="workbench"><section class="panel view" aria-labelledby="image-title"><div class="title"><h2 id="image-title">Sensor image</h2><span id="ready" hidden>Current result</span><span>96 × 48 px</span></div>
 <div class="sensor"><canvas id="image" width="96" height="48" role="img" aria-label="Developed calibration bar image"></canvas><span id="scanline" hidden></span></div>
+<div class="sensor-empty" id="sensor-empty" hidden>Develop a frame to inspect the sensor.</div>
 <div class="row-control"><label for="row">Inspect row</label><input id="row" type="range" min="0" max="47" value="0"><output id="row-number">0</output></div>
-<dl class="readings"><div><dt>Opens</dt><dd id="open-ms">—</dd></div><div><dt>Closes</dt><dd id="close-ms">—</dd></div><div><dt>Light area</dt><dd id="area">—</dd></div><div><dt>Centroid</dt><dd id="centroid">—</dd></div></dl>
-<button id="download" type="button">Download PNG</button></section>
+<dl class="readings"><div><dt>Opens</dt><dd id="open-ms">—</dd></div><div><dt>Closes</dt><dd id="close-ms">—</dd></div><div><dt>Light area</dt><dd id="area">—</dd></div><div><dt>Peak</dt><dd id="peak">—</dd></div><div><dt>Centroid</dt><dd id="centroid">—</dd></div></dl>
+<div class="flash-readings"><h3>Shutter exposure</h3><p id="row-flash-summary">—</p><ul id="row-flashes"></ul></div>
+<div class="view-actions"><button id="download" type="button" disabled>Download PNG</button><button id="rows-download" type="button" disabled>Download rows CSV</button></div></section>
 <section class="panel controls" aria-labelledby="controls-title"><h2 id="controls-title">Capture settings</h2><form id="settings">
 <label class="full">Readout<select id="mode"><option value="global">Global</option><option value="down">Rolling ↓</option><option value="up">Rolling ↑</option></select></label>
+<label class="full">Illumination<select id="illumination"><option value="constant">Continuous</option><option value="flash">Flash</option></select></label>
 <label>Exposure (ms)<input id="exposure" type="number" min="0.0001" max="50" step="any" required></label><label>Row interval (ms)<input id="stride" type="number" min="0" max="5" step="any" required></label>
 <label>Start time (ms)<input id="start" type="number" min="0" max="50" step="any" required></label><label>Bar left (px)<input id="left" type="number" min="-96" max="192" step="any" required></label>
 <label>Speed (px/ms)<input id="speed" type="number" min="-12" max="12" step="any" required></label><label>Bar width (px)<input id="barWidth" type="number" min="0.25" max="32" step="any" required></label>
+<div class="full flashes" id="flash-panel"><div class="flash-head"><span>Flashes (start – end ms, strength)</span><button type="button" class="compact" id="add-flash">Add flash</button></div><div id="flash-rows" class="flash-rows"></div><p id="flash-empty" class="hint" hidden>No flashes. Add one to light the scene in flashes.</p></div>
 <button class="full primary" type="submit" id="render">Develop frame</button></form>
-<div class="store"><button type="button" id="save">Save setup</button><button type="button" id="open">Open saved</button></div><p id="status" role="status"></p></section></div></main><script type="module" src="src/app.mjs"></script></body></html>
+<div class="store"><button type="button" id="save">Save setup</button><button type="button" id="open">Open saved</button></div><p id="status" role="status"></p></section></div>
+<section class="panel examples" aria-labelledby="examples-title"><div class="title"><h2 id="examples-title">Comparison frames</h2><span>Same bar, same 6 ms gate</span></div>
+<div class="example-grid" id="examples"></div></section>
+</main><script type="module" src="src/app.mjs"></script></body></html>

@@ -5,7 +5,7 @@ import {rowWindow,settings} from '../src/timing.mjs';
 import {integrated} from '../src/aperture.mjs';
 import {develop,rowReadings} from '../src/frame.mjs';
 import {gray,rgba} from '../src/raster.mjs';
-import {loadStudy,practice,readStudy,storeStudy} from '../src/session.mjs';
+import {compose,loadStudy,practice,readStudy,storeStudy} from '../src/session.mjs';
 const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-9,`${a} versus ${b}`);
 const m=(left,speed,barWidth=4)=>motion({left,speed,barWidth});
 const t=(mode,exposure=6,stride=.5,start=0)=>settings({mode,exposure,stride,start});
@@ -133,4 +133,100 @@ test('session does not restore unknown formats or missing settings',()=>{
 });
 test('session maps scene and camera without derived pixels',()=>{
   assert.deepEqual(readStudy(practice),{scene:{left:20,speed:1.5,barWidth:4},camera:{mode:'down',exposure:6,stride:.5,start:0}});
+});
+
+// --- flash illumination -------------------------------------------------
+import {lighting,flashWindows} from '../src/flash.mjs';
+const flashStudy=extra=>({...practice,...extra});
+const flashCam=extra=>compose(flashStudy(extra)).camera;
+const flashScene=scene=>motion(flashStudy(scene));
+
+test('flash keeps continuous light as the default',()=>{
+  assert.deepEqual(lighting({}),{illumination:'constant',flashes:[]});
+  assert.deepEqual(lighting({illumination:'flash',flashes:[{start:1,end:2,intensity:3}]}),{illumination:'flash',flashes:[{start:1,end:2,intensity:3}]});
+});
+test('flash validates each start, end and strength',()=>{
+  assert.throws(()=>lighting({illumination:'flash',flashes:[{start:-1,end:2,intensity:3}]}),/Flash #1 needs a start/);
+  assert.throws(()=>lighting({illumination:'flash',flashes:[{start:2,end:2,intensity:3}]}),/Flash #1 needs an end/);
+  assert.throws(()=>lighting({illumination:'flash',flashes:[{start:1,end:2,intensity:-3}]}),/Flash #1 needs a nonnegative/);
+  assert.throws(()=>lighting({illumination:'flash',flashes:[]}),/at least one flash/);
+});
+test('flash ignores a contact that only touches the gate edge',()=>{
+  assert.deepEqual(flashWindows(0,6,[{start:6,end:6.1,intensity:1}]),[]);
+  assert.deepEqual(flashWindows(5,10,[{start:0,end:5,intensity:1},{start:10,end:12,intensity:1}]),[]);
+  assert.ok(flashWindows(6,12,[{start:5.9,end:6.1,intensity:1}]).length===1);
+});
+test('flash clips every flash to its row gate and keeps the true duration',()=>{
+  const hit=flashWindows(0,6,[{start:2.25,end:2.35,intensity:32},{start:4,end:5,intensity:5}]);
+  assert.equal(hit.length,2);
+  near(hit[0].start,2.25); near(hit[0].end,2.35); near(hit[1].start,4); near(hit[1].end,5);
+  const edge=flashWindows(0,6,[{start:5.9,end:6.1,intensity:30}])[0];
+  near(edge.start,5.9); near(edge.end,6); near(edge.duration,.1);
+});
+test('flash divides real exposure by the full row window, not the flash duration',()=>{
+  const scene=flashScene({left:20,speed:1.5,barWidth:4});
+  const camera=flashCam({illumination:'flash',flashes:[{start:2.25,end:2.35,intensity:32}]});
+  const row=develop(scene,camera).rows[0];
+  near(row.area,32*.1*4/6); near(row.flashes[0].duration,.1); near(row.flashes[0].area,row.area);
+  near(row.centroid,25.45);
+});
+test('flash lets two flashes light the same row and reports each one',()=>{
+  const scene=flashScene({left:20,speed:1.5,barWidth:4});
+  const camera=flashCam({illumination:'flash',flashes:[{start:2.25,end:2.35,intensity:32},{start:4,end:4.1,intensity:10}]});
+  const row=develop(scene,camera).rows[0];
+  assert.equal(row.flashes.length,2);
+  assert.deepEqual(row.flashes.map(flash=>flash.id),[1,2]);
+  near(row.flashes[0].area,32*.1*4/6); near(row.flashes[1].area,10*.1*4/6);
+  near(row.flashes[0].centroid,25.45); near(row.flashes[1].centroid,28.075);
+  near(row.area,row.flashes[0].area+row.flashes[1].area);
+});
+test('flash rolling single flash lights early rows and leaves later rows black',()=>{
+  const scene=flashScene({left:20,speed:1.5,barWidth:4});
+  const camera=flashCam({illumination:'flash',flashes:[{start:2.25,end:2.35,intensity:32}]});
+  const image=develop(scene,camera);
+  for(let row=0;row<5;row++) assert.ok(image.rows[row].area>1e-9);
+  for(let row=5;row<48;row++) {near(image.rows[row].area,0); near(image.rows[row].peak,0);}
+  assert.equal(image.rows[5].flashes.length,0);
+});
+test('flash train gives each row group the bar at its real flash time',()=>{
+  const scene=flashScene({left:20,speed:1.5,barWidth:4});
+  const flashes=Array.from({length:5},(_,index)=>({start:2.25+index*6,end:2.35+index*6,intensity:32}));
+  const image=develop(scene,flashCam({illumination:'flash',flashes}));
+  const centers=[image.rows[0].centroid,image.rows[8].centroid,image.rows[20].centroid,image.rows[32].centroid,image.rows[44].centroid];
+  assert.deepEqual(centers.map(value=>Math.round(value)),[25,34,43,52,61]);
+  assert.notEqual(centers[0],centers[4]);
+  assert.equal(image.rows[0].flashes[0].id,1);
+  assert.equal(image.rows[44].flashes[0].id,5);
+  for(const row of image.rows) assert.equal(row.flashes.length,1);
+});
+test('flash that straddles row 0 at 6 ms is half seen by row 0 only',()=>{
+  const scene=flashScene({left:20,speed:1.5,barWidth:4});
+  const camera=flashCam({illumination:'flash',flashes:[{start:5.9,end:6.1,intensity:30}]});
+  const image=develop(scene,camera);
+  near(image.rows[0].flashes[0].duration,.1);
+  near(image.rows[1].flashes[0].duration,.2);
+  near(image.rows[0].area,image.rows[1].area/2);
+  near(image.rows[0].flashes[0].meanTime,5.95);
+  near(image.rows[1].flashes[0].meanTime,6);
+});
+test('flash midpoint sampling would differ from the integrated real light',()=>{
+  const scene=flashScene({left:20,speed:1.5,barWidth:4});
+  const camera=flashCam({illumination:'flash',flashes:[{start:2.25,end:2.35,intensity:32}]});
+  const row=develop(scene,camera).rows[0];
+  // A naive midpoint sampler at 2.3 ms would report full coverage at columns
+  // 23.45-27.45; the integrated flash carries the actual 0.1 ms of motion.
+  near(row.area,2.1333333333333333);
+  near(row.flashes[0].peak,.5333333333333333);
+});
+test('flash setup round-trips through the stored configuration',()=>{
+  const values=flashStudy({illumination:'flash',flashes:[{start:2.25,end:2.35,intensity:32},{start:8.25,end:8.35,intensity:11}]});
+  assert.deepEqual(loadStudy(storeStudy(values)),values);
+});
+test('flash saved setup recomputes the same field',()=>{
+  const values=flashStudy({illumination:'flash',flashes:[{start:2.25,end:2.35,intensity:32}]});
+  const {scene,camera}=compose(values);
+  const again=compose(loadStudy(storeStudy(values)));
+  const a=develop(scene,camera),b=develop(again.scene,again.camera);
+  assert.deepEqual(a.rows.map(row=>row.flashes),b.rows.map(row=>row.flashes));
+  near(a.field[25],b.field[25]);
 });
