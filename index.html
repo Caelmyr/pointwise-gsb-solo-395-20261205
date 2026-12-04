@@ -3,13 +3,34 @@
 <body><main><header><h1>Shutter Study</h1><p>Develop a moving calibration bar with global or rolling exposure.</p></header>
 <div class="workbench"><section class="panel view" aria-labelledby="image-title"><div class="title"><h2 id="image-title">Sensor image</h2><span>96 × 48 px</span></div>
 <div class="sensor"><canvas id="image" width="96" height="48" role="img" aria-label="Developed calibration bar image"></canvas><span id="scanline" hidden></span></div>
-<div class="row-control"><label for="row">Inspect row</label><input id="row" type="range" min="0" max="47" value="0"><output id="row-number">0</output></div>
-<dl class="readings"><div><dt>Opens</dt><dd id="open-ms">—</dd></div><div><dt>Closes</dt><dd id="close-ms">—</dd></div><div><dt>Light area</dt><dd id="area">—</dd></div><div><dt>Centroid</dt><dd id="centroid">—</dd></div></dl>
-<button id="download" type="button">Download PNG</button></section>
+<div class="row-control"><label for="row">Inspect original row</label><input id="row" type="range" min="0" max="47" value="0"><output id="row-number">0</output></div>
+<div class="row-control"><label for="column">Source pixel column</label><input id="column" type="number" min="0" max="95" step="1" value="2"><output id="column-number">2</output></div>
+<dl class="readings"><div><dt>Opens</dt><dd id="open-ms">—</dd></div><div><dt>Closes</dt><dd id="close-ms">—</dd></div><div><dt>Avg bar width</dt><dd id="area">—</dd></div><div><dt>Centroid</dt><dd id="centroid">—</dd></div><div><dt>Pixel value</dt><dd id="pixel-value">—</dd></div></dl>
+<h3 class="subhead" id="breakdown-title">Segment contributions for the selected pixel</h3>
+<div class="table-wrap"><table id="breakdown" aria-describedby="breakdown-title"><thead><tr><th>Segment</th><th>Window ms</th><th>Bar left px</th><th>Overlap ms</th><th>Covered ms</th><th>Share</th></tr></thead><tbody></tbody></table></div>
+<h3 class="subhead">Row acceptance</h3>
+<div id="verdict" class="verdict" aria-live="polite"></div>
+<div class="store"><button type="button" id="download" disabled>Download PNG</button><button type="button" id="download-csv" disabled>Download measurements CSV</button></div></section>
 <section class="panel controls" aria-labelledby="controls-title"><h2 id="controls-title">Capture settings</h2><form id="settings">
+<label class="full">Bar motion<select id="kind"><option value="uniform">Uniform speed</option><option value="waypoints">Timed waypoints</option></select></label>
+<div id="uniform-fields" class="subgrid full">
+<label>Bar left (px)<input id="left" type="number" min="-96" max="192" step="any" required></label>
+<label>Speed (px/ms)<input id="speed" type="number" min="-12" max="12" step="any" required></label>
+</div>
+<fieldset id="waypoint-fields" class="full waypoints" hidden><legend>Bar left edge by time — constant speed between points, held beyond the ends</legend>
+<div class="waypoint-head"><span>Time ms</span><span>Left px</span><span></span></div>
+<div id="waypoint-list"></div>
+<button type="button" id="add-waypoint">Add waypoint</button>
+</fieldset>
+<label>Bar width (px)<input id="barWidth" type="number" min="0.25" max="32" step="any" required></label>
 <label class="full">Readout<select id="mode"><option value="global">Global</option><option value="down">Rolling ↓</option><option value="up">Rolling ↑</option></select></label>
-<label>Exposure (ms)<input id="exposure" type="number" min="0.0001" max="50" step="any" required></label><label>Row interval (ms)<input id="stride" type="number" min="0" max="5" step="any" required></label>
-<label>Start time (ms)<input id="start" type="number" min="0" max="50" step="any" required></label><label>Bar left (px)<input id="left" type="number" min="-96" max="192" step="any" required></label>
-<label>Speed (px/ms)<input id="speed" type="number" min="-12" max="12" step="any" required></label><label>Bar width (px)<input id="barWidth" type="number" min="0.25" max="32" step="any" required></label>
+<label>Exposure (ms)<input id="exposure" type="number" min="0.0001" max="50" step="any" required></label>
+<label>Row interval (ms)<input id="stride" type="number" min="0" max="5" step="any" required></label>
+<label>Start time (ms)<input id="start" type="number" min="0" max="50" step="any" required></label>
 <button class="full primary" type="submit" id="render">Develop frame</button></form>
+<form id="criteria-form" class="criteria"><h3 class="subhead">Row acceptance conditions</h3>
+<label>Min average width (px)<input id="minWidth" type="number" min="0" max="96" step="any" required></label>
+<label>Centroid min (px)<input id="centroidMin" type="number" min="-96" max="192" step="any" required></label>
+<label>Centroid max (px)<input id="centroidMax" type="number" min="-96" max="192" step="any" required></label>
+<p class="hint full">Editing thresholds re-judges the current pixels without changing the PNG. Editing the track or exposure invalidates the frame.</p></form>
 <div class="store"><button type="button" id="save">Save setup</button><button type="button" id="open">Open saved</button></div><p id="status" role="status"></p></section></div></main><script type="module" src="src/app.mjs"></script></body></html>
