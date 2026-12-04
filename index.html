@@ -1,15 +1,79 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shutter Study</title><link rel="stylesheet" href="style.css"></head>
-<body><main><header><h1>Shutter Study</h1><p>Develop a moving calibration bar with global or rolling exposure.</p></header>
+<body><main><header><h1>Shutter Study</h1><p>Develop a moving calibration bar with global or rolling exposure — or try the full-well plate with horizontal charge spill.</p></header>
 <div class="workbench"><section class="panel view" aria-labelledby="image-title"><div class="title"><h2 id="image-title">Sensor image</h2><span>96 × 48 px</span></div>
+
+<div id="average-view">
 <div class="sensor"><canvas id="image" width="96" height="48" role="img" aria-label="Developed calibration bar image"></canvas><span id="scanline" hidden></span></div>
 <div class="row-control"><label for="row">Inspect row</label><input id="row" type="range" min="0" max="47" value="0"><output id="row-number">0</output></div>
 <dl class="readings"><div><dt>Opens</dt><dd id="open-ms">—</dd></div><div><dt>Closes</dt><dd id="close-ms">—</dd></div><div><dt>Light area</dt><dd id="area">—</dd></div><div><dt>Centroid</dt><dd id="centroid">—</dd></div></dl>
-<button id="download" type="button">Download PNG</button></section>
+<button id="download" type="button">Download PNG</button>
+</div>
+
+<div id="plate-view" hidden>
+<p class="plate-rule">灰度 = 该格<b>实留电荷 ÷ 满阱量</b>，三图共用同一满阱尺度，不逐行拉对比度。三张图与各自下载的原灰度 PNG 是同一份数据。</p>
+<div class="maps">
+<figure class="map-card" data-variant="reference">
+<figcaption><strong>参考图 · 无横流</strong><span>只按满阱截顶</span></figcaption>
+<div class="sensor map-sensor"><canvas class="plate-canvas" data-variant="reference" width="96" height="48" tabindex="0" role="img" aria-label="Reference map: incident charge clipped only at the full well"></canvas><span class="cell-mark" hidden></span></div>
+<div class="map-foot"><span class="map-tag" data-map-tag="reference">—</span><button type="button" class="map-download" data-download="reference">Download PNG</button></div>
+</figure>
+<figure class="map-card" data-variant="left">
+<figcaption><strong>向左横流 ←</strong><span>装不下移给左侧下一格</span></figcaption>
+<div class="sensor map-sensor"><canvas class="plate-canvas" data-variant="left" width="96" height="48" tabindex="0" role="img" aria-label="True horizontal spill map flowing left"></canvas><span class="cell-mark" hidden></span></div>
+<div class="map-foot"><span class="map-tag" data-map-tag="left">—</span><button type="button" class="map-download" data-download="left">Download PNG</button></div>
+</figure>
+<figure class="map-card" data-variant="right">
+<figcaption><strong>向右横流 →</strong><span>装不下移给右侧下一格</span></figcaption>
+<div class="sensor map-sensor"><canvas class="plate-canvas" data-variant="right" width="96" height="48" tabindex="0" role="img" aria-label="True horizontal spill map flowing right"></canvas><span class="cell-mark" hidden></span></div>
+<div class="map-foot"><span class="map-tag" data-map-tag="right">—</span><button type="button" class="map-download" data-download="right">Download PNG</button></div>
+</figure>
+</div>
+
+<div class="row-control plate-row-control">
+<label for="plate-row">行 Row</label><input id="plate-row" type="range" min="0" max="47" value="0"><output id="plate-row-number">0</output>
+<label for="plate-col">格 Col</label><input id="plate-col" type="range" min="0" max="95" value="0"><output id="plate-col-number">0</output>
+<span class="click-hint">点任意图中的一格也可定位</span>
+</div>
+
+<h3 class="subhead">该格电荷对照 <span id="cell-coord" class="coord">第 0 行 · 第 0 列（编号从 0 起）</span></h3>
+<div class="table-wrap"><table class="ledger-table">
+<thead><tr><th scope="col">图档</th><th scope="col">原来收到<br>入射电荷</th><th scope="col">前格流来<br>流入电荷</th><th scope="col">自己留下<br>实留电荷</th><th scope="col">往哪流 / 去向</th><th scope="col">流出量</th></tr></thead>
+<tbody id="cell-ledger-body"><tr><td colspan="6" class="empty-cell">Develop the plate to inspect a cell.</td></tr></tbody>
+</table></div>
+
+<h3 class="subhead">每行收支对账 <span class="coord">第 <span id="balance-row">0</span> 行</span></h3>
+<div class="table-wrap"><table class="balance-table">
+<thead><tr><th scope="col">图档</th><th scope="col">入射总量</th><th scope="col">留下</th><th scope="col">截顶</th><th scope="col">排漏列</th><th scope="col">传感器外<br>边界单列</th><th scope="col">对账</th></tr></thead>
+<tbody id="balance-body"><tr><td colspan="7" class="empty-cell">Develop the plate to reconcile a row.</td></tr></tbody>
+</table></div>
+
+<details class="trace" open><summary>流动、排漏与边界的证据明细（第 <span id="trace-row">0</span> 行）</summary>
+<div class="trace-cols">
+<div class="trace-col"><h4>向左 ←</h4><ol id="trace-left" class="trace-list"></ol></div>
+<div class="trace-col"><h4>向右 →</h4><ol id="trace-right" class="trace-list"></ol></div>
+</div>
+</details>
+</div>
+</section>
+
 <section class="panel controls" aria-labelledby="controls-title"><h2 id="controls-title">Capture settings</h2><form id="settings">
-<label class="full">Readout<select id="mode"><option value="global">Global</option><option value="down">Rolling ↓</option><option value="up">Rolling ↑</option></select></label>
-<label>Exposure (ms)<input id="exposure" type="number" min="0.0001" max="50" step="any" required></label><label>Row interval (ms)<input id="stride" type="number" min="0" max="5" step="any" required></label>
-<label>Start time (ms)<input id="start" type="number" min="0" max="50" step="any" required></label><label>Bar left (px)<input id="left" type="number" min="-96" max="192" step="any" required></label>
-<label>Speed (px/ms)<input id="speed" type="number" min="-12" max="12" step="any" required></label><label>Bar width (px)<input id="barWidth" type="number" min="0.25" max="32" step="any" required></label>
-<button class="full primary" type="submit" id="render">Develop frame</button></form>
-<div class="store"><button type="button" id="save">Save setup</button><button type="button" id="open">Open saved</button></div><p id="status" role="status"></p></section></div></main><script type="module" src="src/app.mjs"></script></body></html>
+<label class="full">Workbench 档位<select id="bench"><option value="average">平均亮度模式（原有 · 按开门时间平均）</option><option value="plate" selected>满阱试片（横向串光 · 不先除曝光）</option></select></label>
+<fieldset id="plate-fields" class="plate-fields full"><legend>满阱试片参数</legend>
+<label>每毫秒光强（电荷/ms）<input id="intensity" type="number" min="0" max="1000000000" step="any" value="2" required></label>
+<label>每格满阱量（电荷）<input id="well" type="number" min="0.0001" max="1000000000000" step="any" value="2" required></label>
+<label class="full">排漏列（列编号从 0 算）<select id="drain"><option value="-1">关闭排漏</option></select></label>
+<div class="presets full">
+<button type="button" id="preset-a" class="preset">载入核对示例 A：起点 0 · 宽 1.5 · 速 0.5 · 向下逐行（行隔 1 / 开 2 ms）· 光强 2 · 满阱 2 · 排漏第 3 列</button>
+<button type="button" id="preset-c" class="preset">载入核对示例 C：关排漏 · 全局快门 · 起点 93.5 · 宽 2.5 · 光强 4（向右应有 11 从最后一格流走）</button>
+</div>
+</fieldset>
+<label class="full">Readout 快门<select id="mode"><option value="global">Global 全局</option><option value="down">Rolling ↓ 向下逐行</option><option value="up">Rolling ↑ 向上逐行</option></select></label>
+<label>Exposure 每行开门 (ms)<input id="exposure" type="number" min="0.0001" max="50" step="any" required></label>
+<label>Row interval 行隔 (ms)<input id="stride" type="number" min="0" max="5" step="any" required></label>
+<label>Start time 首行起点 (ms)<input id="start" type="number" min="0" max="50" step="any" required></label>
+<label>Bar left 亮条起点 (px)<input id="left" type="number" min="-96" max="192" step="any" required></label>
+<label>Speed 速度 (px/ms)<input id="speed" type="number" min="-12" max="12" step="any" required></label>
+<label>Bar width 亮条宽 (px)<input id="barWidth" type="number" min="0.25" max="32" step="any" required></label>
+<button class="full primary" type="submit" id="render">Develop frame · 重算</button></form>
+<div class="store"><button type="button" id="save">Save setup 存设置</button><button type="button" id="open">Open saved 重开</button></div><p id="status" role="status"></p></section></div></main><script type="module" src="src/app.mjs"></script></body></html>

@@ -1,0 +1,9 @@
+{
+  "name": "shutter-study",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Row-timed shutter workbench with an average-brightness mode and a full-well horizontal-spill test plate.",
+  "scripts": {
+    "test": "node --test --test-reporter=tap"
+  }
+}
