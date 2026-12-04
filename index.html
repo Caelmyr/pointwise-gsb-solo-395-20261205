@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shutter Study</title><link rel="stylesheet" href="style.css"></head>
+<body><main><header><h1>Shutter Study</h1><p>Develop a moving calibration bar with global or rolling exposure.</p></header>
+<div class="workbench"><section class="panel view" aria-labelledby="image-title"><div class="title"><h2 id="image-title">Sensor image</h2><span>96 × 48 px</span></div>
+<div class="sensor"><canvas id="image" width="96" height="48" role="img" aria-label="Developed calibration bar image"></canvas><span id="scanline" hidden></span></div>
+<div class="row-control"><label for="row">Inspect row</label><input id="row" type="range" min="0" max="47" value="0"><output id="row-number">0</output></div>
+<dl class="readings"><div><dt>Opens</dt><dd id="open-ms">—</dd></div><div><dt>Closes</dt><dd id="close-ms">—</dd></div><div><dt>Light area</dt><dd id="area">—</dd></div><div><dt>Centroid</dt><dd id="centroid">—</dd></div></dl>
+<button id="download" type="button">Download PNG</button></section>
+<section class="panel controls" aria-labelledby="controls-title"><h2 id="controls-title">Capture settings</h2><form id="settings">
+<label class="full">Readout<select id="mode"><option value="global">Global</option><option value="down">Rolling ↓</option><option value="up">Rolling ↑</option></select></label>
+<label>Exposure (ms)<input id="exposure" type="number" min="0.0001" max="50" step="any" required></label><label>Row interval (ms)<input id="stride" type="number" min="0" max="5" step="any" required></label>
+<label>Start time (ms)<input id="start" type="number" min="0" max="50" step="any" required></label><label>Bar left (px)<input id="left" type="number" min="-96" max="192" step="any" required></label>
+<label>Speed (px/ms)<input id="speed" type="number" min="-12" max="12" step="any" required></label><label>Bar width (px)<input id="barWidth" type="number" min="0.25" max="32" step="any" required></label>
+<button class="full primary" type="submit" id="render">Develop frame</button></form>
+<div class="store"><button type="button" id="save">Save setup</button><button type="button" id="open">Open saved</button></div><p id="status" role="status"></p></section></div></main><script type="module" src="src/app.mjs"></script></body></html>
