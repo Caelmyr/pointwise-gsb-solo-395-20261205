@@ -1,0 +1,4289 @@
+{
+  "study": {
+    "scene": {
+      "left": -10,
+      "speed": 1.5,
+      "barWidth": 4
+    },
+    "frameA": {
+      "mode": "down",
+      "exposure": 2,
+      "stride": 0.5,
+      "start": 0
+    },
+    "frameB": {
+      "mode": "up",
+      "exposure": 2,
+      "stride": 0.5,
+      "start": 14
+    },
+    "lampOnIntervals": [
+      [
+        0,
+        13.75
+      ],
+      [
+        24,
+        30
+      ]
+    ],
+    "referenceTime": 25,
+    "alternateReferenceTime": 35
+  },
+  "projectionTolerance": 0.000001,
+  "statusCounts": {
+    "dark-single": 5,
+    "cropped": 22,
+    "single-lit": 2,
+    "confirmed": 5,
+    "unproven": 14
+  },
+  "frameA": [
+    {
+      "row": 0,
+      "start": 0,
+      "end": 2,
+      "litDuration": 2,
+      "state": "dark",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": 1
+    },
+    {
+      "row": 1,
+      "start": 0.5,
+      "end": 2.5,
+      "litDuration": 2,
+      "state": "dark",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": 1.5
+    },
+    {
+      "row": 2,
+      "start": 1,
+      "end": 3,
+      "litDuration": 2,
+      "state": "dark",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": 2
+    },
+    {
+      "row": 3,
+      "start": 1.5,
+      "end": 3.5,
+      "litDuration": 2,
+      "state": "dark",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": 2.5
+    },
+    {
+      "row": 4,
+      "start": 2,
+      "end": 4,
+      "litDuration": 2,
+      "state": "dark",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": 3
+    },
+    {
+      "row": 5,
+      "start": 2.5,
+      "end": 4.5,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": true,
+      "truncated": false,
+      "area": 0.09375,
+      "centroid": 0.5,
+      "peak": 0.09375,
+      "evidenceTime": 3.5
+    },
+    {
+      "row": 6,
+      "start": 3,
+      "end": 5,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": true,
+      "truncated": false,
+      "area": 0.3749999999999999,
+      "centroid": 0.611111111111111,
+      "peak": 0.33333333333333326,
+      "evidenceTime": 4
+    },
+    {
+      "row": 7,
+      "start": 3.5,
+      "end": 5.5,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": true,
+      "truncated": false,
+      "area": 0.84375,
+      "centroid": 0.8209876543209877,
+      "peak": 0.5833333333333333,
+      "evidenceTime": 4.5
+    },
+    {
+      "row": 8,
+      "start": 4,
+      "end": 6,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": true,
+      "truncated": false,
+      "area": 1.5,
+      "centroid": 1.0555555555555556,
+      "peak": 0.8333333333333333,
+      "evidenceTime": 5
+    },
+    {
+      "row": 9,
+      "start": 4.5,
+      "end": 6.5,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": true,
+      "truncated": false,
+      "area": 2.25,
+      "centroid": 1.3287037037037037,
+      "peak": 0.9895833333333333,
+      "evidenceTime": 5.5
+    },
+    {
+      "row": 10,
+      "start": 5,
+      "end": 7,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": true,
+      "truncated": false,
+      "area": 2.9583333333333335,
+      "centroid": 1.6690140845070423,
+      "peak": 0.9583333333333334,
+      "evidenceTime": 6
+    },
+    {
+      "row": 11,
+      "start": 5.5,
+      "end": 7.5,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": true,
+      "truncated": false,
+      "area": 3.4895833333333326,
+      "centroid": 2.1059701492537317,
+      "peak": 0.9895833333333333,
+      "evidenceTime": 6.5
+    },
+    {
+      "row": 12,
+      "start": 6,
+      "end": 8,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": true,
+      "truncated": false,
+      "area": 3.833333333333333,
+      "centroid": 2.6304347826086962,
+      "peak": 1,
+      "evidenceTime": 7
+    },
+    {
+      "row": 13,
+      "start": 6.5,
+      "end": 8.5,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": true,
+      "truncated": false,
+      "area": 3.989583333333333,
+      "centroid": 3.259791122715405,
+      "peak": 0.9895833333333333,
+      "evidenceTime": 7.5
+    },
+    {
+      "row": 14,
+      "start": 7,
+      "end": 9,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": false,
+      "truncated": false,
+      "area": 4,
+      "centroid": 4,
+      "peak": 0.9583333333333334,
+      "evidenceTime": 8
+    },
+    {
+      "row": 15,
+      "start": 7.5,
+      "end": 9.5,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": false,
+      "truncated": false,
+      "area": 4,
+      "centroid": 4.750000000000001,
+      "peak": 0.9895833333333334,
+      "evidenceTime": 8.5
+    },
+    {
+      "row": 16,
+      "start": 8,
+      "end": 10,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": false,
+      "truncated": false,
+      "area": 4,
+      "centroid": 5.5,
+      "peak": 1,
+      "evidenceTime": 9
+    },
+    {
+      "row": 17,
+      "start": 8.5,
+      "end": 10.5,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": false,
+      "truncated": false,
+      "area": 4,
+      "centroid": 6.25,
+      "peak": 0.9895833333333334,
+      "evidenceTime": 9.5
+    },
+    {
+      "row": 18,
+      "start": 9,
+      "end": 11,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": false,
+      "truncated": false,
+      "area": 4,
+      "centroid": 6.999999999999999,
+      "peak": 0.9583333333333333,
+      "evidenceTime": 10
+    },
+    {
+      "row": 19,
+      "start": 9.5,
+      "end": 11.5,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": false,
+      "truncated": false,
+      "area": 4,
+      "centroid": 7.75,
+      "peak": 0.9895833333333334,
+      "evidenceTime": 10.5
+    },
+    {
+      "row": 20,
+      "start": 10,
+      "end": 12,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": false,
+      "truncated": false,
+      "area": 4,
+      "centroid": 8.5,
+      "peak": 1,
+      "evidenceTime": 11
+    },
+    {
+      "row": 21,
+      "start": 10.5,
+      "end": 12.5,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": false,
+      "truncated": false,
+      "area": 4,
+      "centroid": 9.25,
+      "peak": 0.9895833333333334,
+      "evidenceTime": 11.5
+    },
+    {
+      "row": 22,
+      "start": 11,
+      "end": 13,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": false,
+      "truncated": false,
+      "area": 4,
+      "centroid": 10,
+      "peak": 0.9583333333333333,
+      "evidenceTime": 12
+    },
+    {
+      "row": 23,
+      "start": 11.5,
+      "end": 13.5,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": false,
+      "truncated": false,
+      "area": 4,
+      "centroid": 10.75,
+      "peak": 0.9895833333333334,
+      "evidenceTime": 12.5
+    },
+    {
+      "row": 24,
+      "start": 12,
+      "end": 14,
+      "litDuration": 1.75,
+      "state": "lit",
+      "cropped": false,
+      "truncated": true,
+      "area": 3.5,
+      "centroid": 11.3125,
+      "peak": 0.875,
+      "evidenceTime": 12.875
+    },
+    {
+      "row": 25,
+      "start": 12.5,
+      "end": 14.5,
+      "litDuration": 1.25,
+      "state": "lit",
+      "cropped": false,
+      "truncated": true,
+      "area": 2.5,
+      "centroid": 11.6875,
+      "peak": 0.625,
+      "evidenceTime": 13.125
+    },
+    {
+      "row": 26,
+      "start": 13,
+      "end": 15,
+      "litDuration": 0.75,
+      "state": "lit",
+      "cropped": false,
+      "truncated": true,
+      "area": 1.5,
+      "centroid": 12.0625,
+      "peak": 0.375,
+      "evidenceTime": 13.375
+    },
+    {
+      "row": 27,
+      "start": 13.5,
+      "end": 15.5,
+      "litDuration": 0.25,
+      "state": "lit",
+      "cropped": false,
+      "truncated": true,
+      "area": 0.5,
+      "centroid": 12.4375,
+      "peak": 0.125,
+      "evidenceTime": 13.625
+    },
+    {
+      "row": 28,
+      "start": 14,
+      "end": 16,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 29,
+      "start": 14.5,
+      "end": 16.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 30,
+      "start": 15,
+      "end": 17,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 31,
+      "start": 15.5,
+      "end": 17.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 32,
+      "start": 16,
+      "end": 18,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 33,
+      "start": 16.5,
+      "end": 18.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 34,
+      "start": 17,
+      "end": 19,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 35,
+      "start": 17.5,
+      "end": 19.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 36,
+      "start": 18,
+      "end": 20,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 37,
+      "start": 18.5,
+      "end": 20.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 38,
+      "start": 19,
+      "end": 21,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 39,
+      "start": 19.5,
+      "end": 21.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 40,
+      "start": 20,
+      "end": 22,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 41,
+      "start": 20.5,
+      "end": 22.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 42,
+      "start": 21,
+      "end": 23,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 43,
+      "start": 21.5,
+      "end": 23.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 44,
+      "start": 22,
+      "end": 24,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 45,
+      "start": 22.5,
+      "end": 24.5,
+      "litDuration": 0.5,
+      "state": "lit",
+      "cropped": false,
+      "truncated": true,
+      "area": 1,
+      "centroid": 28.375,
+      "peak": 0.25,
+      "evidenceTime": 24.25
+    },
+    {
+      "row": 46,
+      "start": 23,
+      "end": 25,
+      "litDuration": 1,
+      "state": "lit",
+      "cropped": false,
+      "truncated": true,
+      "area": 2,
+      "centroid": 28.749999999999996,
+      "peak": 0.5,
+      "evidenceTime": 24.5
+    },
+    {
+      "row": 47,
+      "start": 23.5,
+      "end": 25.5,
+      "litDuration": 1.5,
+      "state": "lit",
+      "cropped": false,
+      "truncated": true,
+      "area": 3,
+      "centroid": 29.125,
+      "peak": 0.75,
+      "evidenceTime": 24.75
+    }
+  ],
+  "frameB": [
+    {
+      "row": 0,
+      "start": 37.5,
+      "end": 39.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 1,
+      "start": 37,
+      "end": 39,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 2,
+      "start": 36.5,
+      "end": 38.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 3,
+      "start": 36,
+      "end": 38,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 4,
+      "start": 35.5,
+      "end": 37.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 5,
+      "start": 35,
+      "end": 37,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 6,
+      "start": 34.5,
+      "end": 36.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 7,
+      "start": 34,
+      "end": 36,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 8,
+      "start": 33.5,
+      "end": 35.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 9,
+      "start": 33,
+      "end": 35,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 10,
+      "start": 32.5,
+      "end": 34.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 11,
+      "start": 32,
+      "end": 34,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 12,
+      "start": 31.5,
+      "end": 33.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 13,
+      "start": 31,
+      "end": 33,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 14,
+      "start": 30.5,
+      "end": 32.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 15,
+      "start": 30,
+      "end": 32,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 16,
+      "start": 29.5,
+      "end": 31.5,
+      "litDuration": 0.5,
+      "state": "lit",
+      "cropped": false,
+      "truncated": true,
+      "area": 1,
+      "centroid": 36.625,
+      "peak": 0.25,
+      "evidenceTime": 29.75
+    },
+    {
+      "row": 17,
+      "start": 29,
+      "end": 31,
+      "litDuration": 1,
+      "state": "lit",
+      "cropped": false,
+      "truncated": true,
+      "area": 2,
+      "centroid": 36.25,
+      "peak": 0.5,
+      "evidenceTime": 29.5
+    },
+    {
+      "row": 18,
+      "start": 28.5,
+      "end": 30.5,
+      "litDuration": 1.5,
+      "state": "lit",
+      "cropped": false,
+      "truncated": true,
+      "area": 3,
+      "centroid": 35.875,
+      "peak": 0.75,
+      "evidenceTime": 29.25
+    },
+    {
+      "row": 19,
+      "start": 28,
+      "end": 30,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": false,
+      "truncated": false,
+      "area": 4,
+      "centroid": 35.5,
+      "peak": 1,
+      "evidenceTime": 29
+    },
+    {
+      "row": 20,
+      "start": 27.5,
+      "end": 29.5,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": false,
+      "truncated": false,
+      "area": 4,
+      "centroid": 34.75,
+      "peak": 0.9895833333333333,
+      "evidenceTime": 28.5
+    },
+    {
+      "row": 21,
+      "start": 27,
+      "end": 29,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": false,
+      "truncated": false,
+      "area": 4,
+      "centroid": 34,
+      "peak": 0.9583333333333335,
+      "evidenceTime": 28
+    },
+    {
+      "row": 22,
+      "start": 26.5,
+      "end": 28.5,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": false,
+      "truncated": false,
+      "area": 4,
+      "centroid": 33.25,
+      "peak": 0.9895833333333333,
+      "evidenceTime": 27.5
+    },
+    {
+      "row": 23,
+      "start": 26,
+      "end": 28,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": false,
+      "truncated": false,
+      "area": 4,
+      "centroid": 32.5,
+      "peak": 1,
+      "evidenceTime": 27
+    },
+    {
+      "row": 24,
+      "start": 25.5,
+      "end": 27.5,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": false,
+      "truncated": false,
+      "area": 4,
+      "centroid": 31.75,
+      "peak": 0.9895833333333333,
+      "evidenceTime": 26.5
+    },
+    {
+      "row": 25,
+      "start": 25,
+      "end": 27,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": false,
+      "truncated": false,
+      "area": 4,
+      "centroid": 31,
+      "peak": 0.9583333333333335,
+      "evidenceTime": 26
+    },
+    {
+      "row": 26,
+      "start": 24.5,
+      "end": 26.5,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": false,
+      "truncated": false,
+      "area": 4,
+      "centroid": 30.249999999999996,
+      "peak": 0.9895833333333333,
+      "evidenceTime": 25.5
+    },
+    {
+      "row": 27,
+      "start": 24,
+      "end": 26,
+      "litDuration": 2,
+      "state": "lit",
+      "cropped": false,
+      "truncated": false,
+      "area": 4,
+      "centroid": 29.5,
+      "peak": 1,
+      "evidenceTime": 25
+    },
+    {
+      "row": 28,
+      "start": 23.5,
+      "end": 25.5,
+      "litDuration": 1.5,
+      "state": "lit",
+      "cropped": false,
+      "truncated": true,
+      "area": 3,
+      "centroid": 29.125,
+      "peak": 0.75,
+      "evidenceTime": 24.75
+    },
+    {
+      "row": 29,
+      "start": 23,
+      "end": 25,
+      "litDuration": 1,
+      "state": "lit",
+      "cropped": false,
+      "truncated": true,
+      "area": 2,
+      "centroid": 28.749999999999996,
+      "peak": 0.5,
+      "evidenceTime": 24.5
+    },
+    {
+      "row": 30,
+      "start": 22.5,
+      "end": 24.5,
+      "litDuration": 0.5,
+      "state": "lit",
+      "cropped": false,
+      "truncated": true,
+      "area": 1,
+      "centroid": 28.375,
+      "peak": 0.25,
+      "evidenceTime": 24.25
+    },
+    {
+      "row": 31,
+      "start": 22,
+      "end": 24,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 32,
+      "start": 21.5,
+      "end": 23.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 33,
+      "start": 21,
+      "end": 23,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 34,
+      "start": 20.5,
+      "end": 22.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 35,
+      "start": 20,
+      "end": 22,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 36,
+      "start": 19.5,
+      "end": 21.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 37,
+      "start": 19,
+      "end": 21,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 38,
+      "start": 18.5,
+      "end": 20.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 39,
+      "start": 18,
+      "end": 20,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 40,
+      "start": 17.5,
+      "end": 19.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 41,
+      "start": 17,
+      "end": 19,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 42,
+      "start": 16.5,
+      "end": 18.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 43,
+      "start": 16,
+      "end": 18,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 44,
+      "start": 15.5,
+      "end": 17.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 45,
+      "start": 15,
+      "end": 17,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 46,
+      "start": 14.5,
+      "end": 16.5,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    },
+    {
+      "row": 47,
+      "start": 14,
+      "end": 16,
+      "litDuration": 0,
+      "state": "unlit",
+      "cropped": false,
+      "truncated": false,
+      "area": 0,
+      "centroid": null,
+      "peak": 0,
+      "evidenceTime": null
+    }
+  ],
+  "fused": [
+    {
+      "row": 0,
+      "status": "dark-single",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "dark",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": 1,
+        "start": 0,
+        "end": 2,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 37.5,
+        "end": 39.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 1,
+      "status": "dark-single",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "dark",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": 1.5,
+        "start": 0.5,
+        "end": 2.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 37,
+        "end": 39,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 2,
+      "status": "dark-single",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "dark",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": 2,
+        "start": 1,
+        "end": 3,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 36.5,
+        "end": 38.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 3,
+      "status": "dark-single",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "dark",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": 2.5,
+        "start": 1.5,
+        "end": 3.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 36,
+        "end": 38,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 4,
+      "status": "dark-single",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "dark",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": 3,
+        "start": 2,
+        "end": 4,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 35.5,
+        "end": 37.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 5,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": true,
+        "truncated": false,
+        "area": 0.09375,
+        "centroid": 0.5,
+        "evidenceTime": 3.5,
+        "start": 2.5,
+        "end": 4.5,
+        "projectedCentroid": 32.75
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 35,
+        "end": 37,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 32.75
+    },
+    {
+      "row": 6,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": true,
+        "truncated": false,
+        "area": 0.3749999999999999,
+        "centroid": 0.611111111111111,
+        "evidenceTime": 4,
+        "start": 3,
+        "end": 5,
+        "projectedCentroid": 32.111111111111114
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 34.5,
+        "end": 36.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 32.111111111111114
+    },
+    {
+      "row": 7,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": true,
+        "truncated": false,
+        "area": 0.84375,
+        "centroid": 0.8209876543209877,
+        "evidenceTime": 4.5,
+        "start": 3.5,
+        "end": 5.5,
+        "projectedCentroid": 31.570987654320987
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 34,
+        "end": 36,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 31.570987654320987
+    },
+    {
+      "row": 8,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": true,
+        "truncated": false,
+        "area": 1.5,
+        "centroid": 1.0555555555555556,
+        "evidenceTime": 5,
+        "start": 4,
+        "end": 6,
+        "projectedCentroid": 31.055555555555557
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 33.5,
+        "end": 35.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 31.055555555555557
+    },
+    {
+      "row": 9,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": true,
+        "truncated": false,
+        "area": 2.25,
+        "centroid": 1.3287037037037037,
+        "evidenceTime": 5.5,
+        "start": 4.5,
+        "end": 6.5,
+        "projectedCentroid": 30.578703703703702
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 33,
+        "end": 35,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 30.578703703703702
+    },
+    {
+      "row": 10,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": true,
+        "truncated": false,
+        "area": 2.9583333333333335,
+        "centroid": 1.6690140845070423,
+        "evidenceTime": 6,
+        "start": 5,
+        "end": 7,
+        "projectedCentroid": 30.169014084507044
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 32.5,
+        "end": 34.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 30.169014084507044
+    },
+    {
+      "row": 11,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": true,
+        "truncated": false,
+        "area": 3.4895833333333326,
+        "centroid": 2.1059701492537317,
+        "evidenceTime": 6.5,
+        "start": 5.5,
+        "end": 7.5,
+        "projectedCentroid": 29.855970149253732
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 32,
+        "end": 34,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 29.855970149253732
+    },
+    {
+      "row": 12,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": true,
+        "truncated": false,
+        "area": 3.833333333333333,
+        "centroid": 2.6304347826086962,
+        "evidenceTime": 7,
+        "start": 6,
+        "end": 8,
+        "projectedCentroid": 29.630434782608695
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 31.5,
+        "end": 33.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 29.630434782608695
+    },
+    {
+      "row": 13,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": true,
+        "truncated": false,
+        "area": 3.989583333333333,
+        "centroid": 3.259791122715405,
+        "evidenceTime": 7.5,
+        "start": 6.5,
+        "end": 8.5,
+        "projectedCentroid": 29.509791122715406
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 31,
+        "end": 33,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 29.509791122715406
+    },
+    {
+      "row": 14,
+      "status": "single-lit",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 4,
+        "evidenceTime": 8,
+        "start": 7,
+        "end": 9,
+        "projectedCentroid": 29.5
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 30.5,
+        "end": 32.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 29.5
+    },
+    {
+      "row": 15,
+      "status": "single-lit",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 4.750000000000001,
+        "evidenceTime": 8.5,
+        "start": 7.5,
+        "end": 9.5,
+        "projectedCentroid": 29.5
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 30,
+        "end": 32,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 29.5
+    },
+    {
+      "row": 16,
+      "status": "cropped",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 5.5,
+        "evidenceTime": 9,
+        "start": 8,
+        "end": 10,
+        "projectedCentroid": 29.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 1,
+        "centroid": 36.625,
+        "evidenceTime": 29.75,
+        "start": 29.5,
+        "end": 31.5,
+        "projectedCentroid": 29.5
+      },
+      "centroidAtT0": 29.5
+    },
+    {
+      "row": 17,
+      "status": "cropped",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 6.25,
+        "evidenceTime": 9.5,
+        "start": 8.5,
+        "end": 10.5,
+        "projectedCentroid": 29.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 2,
+        "centroid": 36.25,
+        "evidenceTime": 29.5,
+        "start": 29,
+        "end": 31,
+        "projectedCentroid": 29.5
+      },
+      "centroidAtT0": 29.5
+    },
+    {
+      "row": 18,
+      "status": "cropped",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 6.999999999999999,
+        "evidenceTime": 10,
+        "start": 9,
+        "end": 11,
+        "projectedCentroid": 29.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 3,
+        "centroid": 35.875,
+        "evidenceTime": 29.25,
+        "start": 28.5,
+        "end": 30.5,
+        "projectedCentroid": 29.5
+      },
+      "centroidAtT0": 29.5
+    },
+    {
+      "row": 19,
+      "status": "confirmed",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": 0,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 7.75,
+        "evidenceTime": 10.5,
+        "start": 9.5,
+        "end": 11.5,
+        "projectedCentroid": 29.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 35.5,
+        "evidenceTime": 29,
+        "start": 28,
+        "end": 30,
+        "projectedCentroid": 29.5
+      },
+      "centroidAtT0": 29.5
+    },
+    {
+      "row": 20,
+      "status": "confirmed",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": 0,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 8.5,
+        "evidenceTime": 11,
+        "start": 10,
+        "end": 12,
+        "projectedCentroid": 29.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 34.75,
+        "evidenceTime": 28.5,
+        "start": 27.5,
+        "end": 29.5,
+        "projectedCentroid": 29.5
+      },
+      "centroidAtT0": 29.5
+    },
+    {
+      "row": 21,
+      "status": "confirmed",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": 0,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 9.25,
+        "evidenceTime": 11.5,
+        "start": 10.5,
+        "end": 12.5,
+        "projectedCentroid": 29.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 34,
+        "evidenceTime": 28,
+        "start": 27,
+        "end": 29,
+        "projectedCentroid": 29.5
+      },
+      "centroidAtT0": 29.5
+    },
+    {
+      "row": 22,
+      "status": "confirmed",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": 0,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 10,
+        "evidenceTime": 12,
+        "start": 11,
+        "end": 13,
+        "projectedCentroid": 29.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 33.25,
+        "evidenceTime": 27.5,
+        "start": 26.5,
+        "end": 28.5,
+        "projectedCentroid": 29.5
+      },
+      "centroidAtT0": 29.5
+    },
+    {
+      "row": 23,
+      "status": "confirmed",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": 0,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 10.75,
+        "evidenceTime": 12.5,
+        "start": 11.5,
+        "end": 13.5,
+        "projectedCentroid": 29.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 32.5,
+        "evidenceTime": 27,
+        "start": 26,
+        "end": 28,
+        "projectedCentroid": 29.5
+      },
+      "centroidAtT0": 29.5
+    },
+    {
+      "row": 24,
+      "status": "cropped",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 3.5,
+        "centroid": 11.3125,
+        "evidenceTime": 12.875,
+        "start": 12,
+        "end": 14,
+        "projectedCentroid": 29.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 31.75,
+        "evidenceTime": 26.5,
+        "start": 25.5,
+        "end": 27.5,
+        "projectedCentroid": 29.5
+      },
+      "centroidAtT0": 29.5
+    },
+    {
+      "row": 25,
+      "status": "cropped",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 2.5,
+        "centroid": 11.6875,
+        "evidenceTime": 13.125,
+        "start": 12.5,
+        "end": 14.5,
+        "projectedCentroid": 29.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 31,
+        "evidenceTime": 26,
+        "start": 25,
+        "end": 27,
+        "projectedCentroid": 29.5
+      },
+      "centroidAtT0": 29.5
+    },
+    {
+      "row": 26,
+      "status": "cropped",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 1.5,
+        "centroid": 12.0625,
+        "evidenceTime": 13.375,
+        "start": 13,
+        "end": 15,
+        "projectedCentroid": 29.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 30.249999999999996,
+        "evidenceTime": 25.5,
+        "start": 24.5,
+        "end": 26.5,
+        "projectedCentroid": 29.499999999999996
+      },
+      "centroidAtT0": 29.5
+    },
+    {
+      "row": 27,
+      "status": "cropped",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 0.5,
+        "centroid": 12.4375,
+        "evidenceTime": 13.625,
+        "start": 13.5,
+        "end": 15.5,
+        "projectedCentroid": 29.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 29.5,
+        "evidenceTime": 25,
+        "start": 24,
+        "end": 26,
+        "projectedCentroid": 29.5
+      },
+      "centroidAtT0": 29.5
+    },
+    {
+      "row": 28,
+      "status": "cropped",
+      "sources": [
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 14,
+        "end": 16,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 3,
+        "centroid": 29.125,
+        "evidenceTime": 24.75,
+        "start": 23.5,
+        "end": 25.5,
+        "projectedCentroid": 29.5
+      },
+      "centroidAtT0": 29.5
+    },
+    {
+      "row": 29,
+      "status": "cropped",
+      "sources": [
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 14.5,
+        "end": 16.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 2,
+        "centroid": 28.749999999999996,
+        "evidenceTime": 24.5,
+        "start": 23,
+        "end": 25,
+        "projectedCentroid": 29.499999999999996
+      },
+      "centroidAtT0": 29.499999999999996
+    },
+    {
+      "row": 30,
+      "status": "cropped",
+      "sources": [
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 15,
+        "end": 17,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 1,
+        "centroid": 28.375,
+        "evidenceTime": 24.25,
+        "start": 22.5,
+        "end": 24.5,
+        "projectedCentroid": 29.5
+      },
+      "centroidAtT0": 29.5
+    },
+    {
+      "row": 31,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 15.5,
+        "end": 17.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 22,
+        "end": 24,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 32,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 16,
+        "end": 18,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 21.5,
+        "end": 23.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 33,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 16.5,
+        "end": 18.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 21,
+        "end": 23,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 34,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 17,
+        "end": 19,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 20.5,
+        "end": 22.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 35,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 17.5,
+        "end": 19.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 20,
+        "end": 22,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 36,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 18,
+        "end": 20,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 19.5,
+        "end": 21.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 37,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 18.5,
+        "end": 20.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 19,
+        "end": 21,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 38,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 19,
+        "end": 21,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 18.5,
+        "end": 20.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 39,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 19.5,
+        "end": 21.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 18,
+        "end": 20,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 40,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 20,
+        "end": 22,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 17.5,
+        "end": 19.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 41,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 20.5,
+        "end": 22.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 17,
+        "end": 19,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 42,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 21,
+        "end": 23,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 16.5,
+        "end": 18.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 43,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 21.5,
+        "end": 23.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 16,
+        "end": 18,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 44,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 22,
+        "end": 24,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 15.5,
+        "end": 17.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 45,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 1,
+        "centroid": 28.375,
+        "evidenceTime": 24.25,
+        "start": 22.5,
+        "end": 24.5,
+        "projectedCentroid": 29.5
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 15,
+        "end": 17,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 29.5
+    },
+    {
+      "row": 46,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 2,
+        "centroid": 28.749999999999996,
+        "evidenceTime": 24.5,
+        "start": 23,
+        "end": 25,
+        "projectedCentroid": 29.499999999999996
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 14.5,
+        "end": 16.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 29.499999999999996
+    },
+    {
+      "row": 47,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 3,
+        "centroid": 29.125,
+        "evidenceTime": 24.75,
+        "start": 23.5,
+        "end": 25.5,
+        "projectedCentroid": 29.5
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 14,
+        "end": 16,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 29.5
+    }
+  ],
+  "reshootPlan": {
+    "decision": "deliver-partial",
+    "budgetRows": 6,
+    "minSpan": 12,
+    "widestEvidenceRun": {
+      "from": 0,
+      "to": 30,
+      "length": 31
+    },
+    "recommendedWindow": {
+      "from": 31,
+      "to": 36,
+      "score": 12,
+      "gain": [
+        {
+          "row": 31,
+          "status": "unproven",
+          "score": 2
+        },
+        {
+          "row": 32,
+          "status": "unproven",
+          "score": 2
+        },
+        {
+          "row": 33,
+          "status": "unproven",
+          "score": 2
+        },
+        {
+          "row": 34,
+          "status": "unproven",
+          "score": 2
+        },
+        {
+          "row": 35,
+          "status": "unproven",
+          "score": 2
+        },
+        {
+          "row": 36,
+          "status": "unproven",
+          "score": 2
+        }
+      ]
+    },
+    "reason": "A 31-row evidence run already meets the 12-row span; deliver the partial result first and keep the reshoot window advisory."
+  },
+  "recheckAt": [
+    {
+      "row": 0,
+      "status": "dark-single",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "dark",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": 1,
+        "start": 0,
+        "end": 2,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 37.5,
+        "end": 39.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 1,
+      "status": "dark-single",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "dark",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": 1.5,
+        "start": 0.5,
+        "end": 2.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 37,
+        "end": 39,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 2,
+      "status": "dark-single",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "dark",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": 2,
+        "start": 1,
+        "end": 3,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 36.5,
+        "end": 38.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 3,
+      "status": "dark-single",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "dark",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": 2.5,
+        "start": 1.5,
+        "end": 3.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 36,
+        "end": 38,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 4,
+      "status": "dark-single",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "dark",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": 3,
+        "start": 2,
+        "end": 4,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 35.5,
+        "end": 37.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 5,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": true,
+        "truncated": false,
+        "area": 0.09375,
+        "centroid": 0.5,
+        "evidenceTime": 3.5,
+        "start": 2.5,
+        "end": 4.5,
+        "projectedCentroid": 47.75
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 35,
+        "end": 37,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 47.75
+    },
+    {
+      "row": 6,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": true,
+        "truncated": false,
+        "area": 0.3749999999999999,
+        "centroid": 0.611111111111111,
+        "evidenceTime": 4,
+        "start": 3,
+        "end": 5,
+        "projectedCentroid": 47.111111111111114
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 34.5,
+        "end": 36.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 47.111111111111114
+    },
+    {
+      "row": 7,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": true,
+        "truncated": false,
+        "area": 0.84375,
+        "centroid": 0.8209876543209877,
+        "evidenceTime": 4.5,
+        "start": 3.5,
+        "end": 5.5,
+        "projectedCentroid": 46.57098765432099
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 34,
+        "end": 36,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 46.57098765432099
+    },
+    {
+      "row": 8,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": true,
+        "truncated": false,
+        "area": 1.5,
+        "centroid": 1.0555555555555556,
+        "evidenceTime": 5,
+        "start": 4,
+        "end": 6,
+        "projectedCentroid": 46.05555555555556
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 33.5,
+        "end": 35.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 46.05555555555556
+    },
+    {
+      "row": 9,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": true,
+        "truncated": false,
+        "area": 2.25,
+        "centroid": 1.3287037037037037,
+        "evidenceTime": 5.5,
+        "start": 4.5,
+        "end": 6.5,
+        "projectedCentroid": 45.5787037037037
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 33,
+        "end": 35,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 45.5787037037037
+    },
+    {
+      "row": 10,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": true,
+        "truncated": false,
+        "area": 2.9583333333333335,
+        "centroid": 1.6690140845070423,
+        "evidenceTime": 6,
+        "start": 5,
+        "end": 7,
+        "projectedCentroid": 45.16901408450704
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 32.5,
+        "end": 34.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 45.16901408450704
+    },
+    {
+      "row": 11,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": true,
+        "truncated": false,
+        "area": 3.4895833333333326,
+        "centroid": 2.1059701492537317,
+        "evidenceTime": 6.5,
+        "start": 5.5,
+        "end": 7.5,
+        "projectedCentroid": 44.85597014925373
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 32,
+        "end": 34,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 44.85597014925373
+    },
+    {
+      "row": 12,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": true,
+        "truncated": false,
+        "area": 3.833333333333333,
+        "centroid": 2.6304347826086962,
+        "evidenceTime": 7,
+        "start": 6,
+        "end": 8,
+        "projectedCentroid": 44.630434782608695
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 31.5,
+        "end": 33.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 44.630434782608695
+    },
+    {
+      "row": 13,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": true,
+        "truncated": false,
+        "area": 3.989583333333333,
+        "centroid": 3.259791122715405,
+        "evidenceTime": 7.5,
+        "start": 6.5,
+        "end": 8.5,
+        "projectedCentroid": 44.509791122715406
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 31,
+        "end": 33,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 44.509791122715406
+    },
+    {
+      "row": 14,
+      "status": "single-lit",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 4,
+        "evidenceTime": 8,
+        "start": 7,
+        "end": 9,
+        "projectedCentroid": 44.5
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 30.5,
+        "end": 32.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 44.5
+    },
+    {
+      "row": 15,
+      "status": "single-lit",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 4.750000000000001,
+        "evidenceTime": 8.5,
+        "start": 7.5,
+        "end": 9.5,
+        "projectedCentroid": 44.5
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 30,
+        "end": 32,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 44.5
+    },
+    {
+      "row": 16,
+      "status": "cropped",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 5.5,
+        "evidenceTime": 9,
+        "start": 8,
+        "end": 10,
+        "projectedCentroid": 44.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 1,
+        "centroid": 36.625,
+        "evidenceTime": 29.75,
+        "start": 29.5,
+        "end": 31.5,
+        "projectedCentroid": 44.5
+      },
+      "centroidAtT0": 44.5
+    },
+    {
+      "row": 17,
+      "status": "cropped",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 6.25,
+        "evidenceTime": 9.5,
+        "start": 8.5,
+        "end": 10.5,
+        "projectedCentroid": 44.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 2,
+        "centroid": 36.25,
+        "evidenceTime": 29.5,
+        "start": 29,
+        "end": 31,
+        "projectedCentroid": 44.5
+      },
+      "centroidAtT0": 44.5
+    },
+    {
+      "row": 18,
+      "status": "cropped",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 6.999999999999999,
+        "evidenceTime": 10,
+        "start": 9,
+        "end": 11,
+        "projectedCentroid": 44.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 3,
+        "centroid": 35.875,
+        "evidenceTime": 29.25,
+        "start": 28.5,
+        "end": 30.5,
+        "projectedCentroid": 44.5
+      },
+      "centroidAtT0": 44.5
+    },
+    {
+      "row": 19,
+      "status": "confirmed",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": 0,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 7.75,
+        "evidenceTime": 10.5,
+        "start": 9.5,
+        "end": 11.5,
+        "projectedCentroid": 44.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 35.5,
+        "evidenceTime": 29,
+        "start": 28,
+        "end": 30,
+        "projectedCentroid": 44.5
+      },
+      "centroidAtT0": 44.5
+    },
+    {
+      "row": 20,
+      "status": "confirmed",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": 0,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 8.5,
+        "evidenceTime": 11,
+        "start": 10,
+        "end": 12,
+        "projectedCentroid": 44.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 34.75,
+        "evidenceTime": 28.5,
+        "start": 27.5,
+        "end": 29.5,
+        "projectedCentroid": 44.5
+      },
+      "centroidAtT0": 44.5
+    },
+    {
+      "row": 21,
+      "status": "confirmed",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": 0,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 9.25,
+        "evidenceTime": 11.5,
+        "start": 10.5,
+        "end": 12.5,
+        "projectedCentroid": 44.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 34,
+        "evidenceTime": 28,
+        "start": 27,
+        "end": 29,
+        "projectedCentroid": 44.5
+      },
+      "centroidAtT0": 44.5
+    },
+    {
+      "row": 22,
+      "status": "confirmed",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": 0,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 10,
+        "evidenceTime": 12,
+        "start": 11,
+        "end": 13,
+        "projectedCentroid": 44.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 33.25,
+        "evidenceTime": 27.5,
+        "start": 26.5,
+        "end": 28.5,
+        "projectedCentroid": 44.5
+      },
+      "centroidAtT0": 44.5
+    },
+    {
+      "row": 23,
+      "status": "confirmed",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": 0,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 10.75,
+        "evidenceTime": 12.5,
+        "start": 11.5,
+        "end": 13.5,
+        "projectedCentroid": 44.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 32.5,
+        "evidenceTime": 27,
+        "start": 26,
+        "end": 28,
+        "projectedCentroid": 44.5
+      },
+      "centroidAtT0": 44.5
+    },
+    {
+      "row": 24,
+      "status": "cropped",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 3.5,
+        "centroid": 11.3125,
+        "evidenceTime": 12.875,
+        "start": 12,
+        "end": 14,
+        "projectedCentroid": 44.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 31.75,
+        "evidenceTime": 26.5,
+        "start": 25.5,
+        "end": 27.5,
+        "projectedCentroid": 44.5
+      },
+      "centroidAtT0": 44.5
+    },
+    {
+      "row": 25,
+      "status": "cropped",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 2.5,
+        "centroid": 11.6875,
+        "evidenceTime": 13.125,
+        "start": 12.5,
+        "end": 14.5,
+        "projectedCentroid": 44.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 31,
+        "evidenceTime": 26,
+        "start": 25,
+        "end": 27,
+        "projectedCentroid": 44.5
+      },
+      "centroidAtT0": 44.5
+    },
+    {
+      "row": 26,
+      "status": "cropped",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 1.5,
+        "centroid": 12.0625,
+        "evidenceTime": 13.375,
+        "start": 13,
+        "end": 15,
+        "projectedCentroid": 44.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 30.249999999999996,
+        "evidenceTime": 25.5,
+        "start": 24.5,
+        "end": 26.5,
+        "projectedCentroid": 44.5
+      },
+      "centroidAtT0": 44.5
+    },
+    {
+      "row": 27,
+      "status": "cropped",
+      "sources": [
+        "A",
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 0.5,
+        "centroid": 12.4375,
+        "evidenceTime": 13.625,
+        "start": 13.5,
+        "end": 15.5,
+        "projectedCentroid": 44.5
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": false,
+        "area": 4,
+        "centroid": 29.5,
+        "evidenceTime": 25,
+        "start": 24,
+        "end": 26,
+        "projectedCentroid": 44.5
+      },
+      "centroidAtT0": 44.5
+    },
+    {
+      "row": 28,
+      "status": "cropped",
+      "sources": [
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 14,
+        "end": 16,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 3,
+        "centroid": 29.125,
+        "evidenceTime": 24.75,
+        "start": 23.5,
+        "end": 25.5,
+        "projectedCentroid": 44.5
+      },
+      "centroidAtT0": 44.5
+    },
+    {
+      "row": 29,
+      "status": "cropped",
+      "sources": [
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 14.5,
+        "end": 16.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 2,
+        "centroid": 28.749999999999996,
+        "evidenceTime": 24.5,
+        "start": 23,
+        "end": 25,
+        "projectedCentroid": 44.5
+      },
+      "centroidAtT0": 44.5
+    },
+    {
+      "row": 30,
+      "status": "cropped",
+      "sources": [
+        "B"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 15,
+        "end": 17,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 1,
+        "centroid": 28.375,
+        "evidenceTime": 24.25,
+        "start": 22.5,
+        "end": 24.5,
+        "projectedCentroid": 44.5
+      },
+      "centroidAtT0": 44.5
+    },
+    {
+      "row": 31,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 15.5,
+        "end": 17.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 22,
+        "end": 24,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 32,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 16,
+        "end": 18,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 21.5,
+        "end": 23.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 33,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 16.5,
+        "end": 18.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 21,
+        "end": 23,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 34,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 17,
+        "end": 19,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 20.5,
+        "end": 22.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 35,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 17.5,
+        "end": 19.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 20,
+        "end": 22,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 36,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 18,
+        "end": 20,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 19.5,
+        "end": 21.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 37,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 18.5,
+        "end": 20.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 19,
+        "end": 21,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 38,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 19,
+        "end": 21,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 18.5,
+        "end": 20.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 39,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 19.5,
+        "end": 21.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 18,
+        "end": 20,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 40,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 20,
+        "end": 22,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 17.5,
+        "end": 19.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 41,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 20.5,
+        "end": 22.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 17,
+        "end": 19,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 42,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 21,
+        "end": 23,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 16.5,
+        "end": 18.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 43,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 21.5,
+        "end": 23.5,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 16,
+        "end": 18,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 44,
+      "status": "unproven",
+      "sources": [],
+      "residual": null,
+      "sourceA": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 22,
+        "end": 24,
+        "projectedCentroid": null
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 15.5,
+        "end": 17.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": null
+    },
+    {
+      "row": 45,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 1,
+        "centroid": 28.375,
+        "evidenceTime": 24.25,
+        "start": 22.5,
+        "end": 24.5,
+        "projectedCentroid": 44.5
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 15,
+        "end": 17,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 44.5
+    },
+    {
+      "row": 46,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 2,
+        "centroid": 28.749999999999996,
+        "evidenceTime": 24.5,
+        "start": 23,
+        "end": 25,
+        "projectedCentroid": 44.5
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 14.5,
+        "end": 16.5,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 44.5
+    },
+    {
+      "row": 47,
+      "status": "cropped",
+      "sources": [
+        "A"
+      ],
+      "residual": null,
+      "sourceA": {
+        "state": "lit",
+        "cropped": false,
+        "truncated": true,
+        "area": 3,
+        "centroid": 29.125,
+        "evidenceTime": 24.75,
+        "start": 23.5,
+        "end": 25.5,
+        "projectedCentroid": 44.5
+      },
+      "sourceB": {
+        "state": "unlit",
+        "cropped": false,
+        "truncated": false,
+        "area": 0,
+        "centroid": null,
+        "evidenceTime": null,
+        "start": 14,
+        "end": 16,
+        "projectedCentroid": null
+      },
+      "centroidAtT0": 44.5
+    }
+  ]
+}
