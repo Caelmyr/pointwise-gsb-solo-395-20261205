@@ -1,0 +1,14 @@
+{
+  "name": "shutter-study-quant-delivery",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Contrast-aware 8-bit quantization, export and acceptance for the Shutter Study row-timed shutter bench.",
+  "scripts": {
+    "build:delivery": "node quant/studio.mjs build --spec quant/study-spec.json --out deliverables",
+    "verify:delivery": "node quant/studio.mjs verify --spec quant/study-spec.json --dir deliverables",
+    "rebind-demo": "node quant/rebind-demo.mjs",
+    "test": "node --test --test-reporter=tap"
+  },
+  "engines": {"node": ">=20"}
+}

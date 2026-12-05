@@ -1,0 +1,26 @@
+{
+  "kind": "shutter-study-linear-field-float64-le",
+  "width": 96,
+  "height": 48,
+  "channels": 1,
+  "dtype": "float64-le",
+  "count": 4608,
+  "sha256": "4c907124437bfaf4610bbcd3bf3e1e8292abaedeeb530b599e74d28e0d0634cf",
+  "capture": {
+    "mode": "up",
+    "exposure": 4,
+    "stride": 1.5,
+    "start": 0,
+    "left": 20,
+    "speed": 1.5,
+    "barWidth": 4
+  },
+  "engine": {
+    "modules": [
+      "src/scene.mjs",
+      "src/timing.mjs",
+      "src/aperture.mjs",
+      "src/frame.mjs"
+    ]
+  }
+}

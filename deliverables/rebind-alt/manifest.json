@@ -1,0 +1,73 @@
+{
+  "manifestVersion": 1,
+  "specName": "Shutter Study — REBIND DEMO contract (mutated white ROI + tighter code deltas)",
+  "specPath": "quant/study-spec.rebind-demo.json",
+  "specFingerprint": "3590fc4ac6e2754715751b10784e2541d1b0b9d4793f2c7a3c050dbc555207d1",
+  "verdict": "accepted",
+  "criticalRulers": [
+    {
+      "id": "R1-strip-contrast",
+      "policy": "critical",
+      "status": "pass",
+      "requiredMinCodeDelta": 128,
+      "achievedCodeDelta": 247,
+      "marginCodes": 118.5
+    }
+  ],
+  "degradableRulers": [],
+  "sourceSha256": "4c907124437bfaf4610bbcd3bf3e1e8292abaedeeb530b599e74d28e0d0634cf",
+  "primaryImageSha256": "1b18c7b07c5bd1065dd27fda88455f586b64c084ea29840ea8dfcd9e94557ab7",
+  "files": [
+    {
+      "name": "shutter-study-gray8.png",
+      "bytes": 167,
+      "sha256": "1b18c7b07c5bd1065dd27fda88455f586b64c084ea29840ea8dfcd9e94557ab7"
+    },
+    {
+      "name": "shutter-study-uniform8.png",
+      "bytes": 173,
+      "sha256": "90cb45d524a2474a06a1c816d084ed03cc3f9491ae7c2f4fbc827a5d0f2a7d55"
+    },
+    {
+      "name": "shutter-study-native8.png",
+      "bytes": 169,
+      "sha256": "6f00cccd35a1e74954a75c1c2fecabaa88d34fd2aed88c4e6cbb5cb09631cac2"
+    },
+    {
+      "name": "source-linear.f64",
+      "bytes": 36864,
+      "sha256": "4c907124437bfaf4610bbcd3bf3e1e8292abaedeeb530b599e74d28e0d0634cf"
+    },
+    {
+      "name": "source-meta.json",
+      "bytes": 505,
+      "sha256": "58d9fd868568fec99b46d2d5cce450b7bbd27bd32ebbac27ea6b9f1e2eb55e95"
+    },
+    {
+      "name": "clock.json",
+      "bytes": 6734,
+      "sha256": "ed3dee309c74cebff847e3163c7e5171290bccde345a5f230cbbed2cc4c44555"
+    },
+    {
+      "name": "clock.csv",
+      "bytes": 924,
+      "sha256": "68e989aacc9169838b5390e918d1fca9a19af82bb02606c46d3008f2a64a4f97"
+    },
+    {
+      "name": "palette.json",
+      "bytes": 9664,
+      "sha256": "b23e0d4840856960274bea0a34c015e1098d94d36fa50173bcf650665c115bd9"
+    },
+    {
+      "name": "acceptance.json",
+      "bytes": 16867,
+      "sha256": "b95ba78b23f253308f651f9ab5d21c57473cf2b524febad7c4ec8d35470c4df1"
+    },
+    {
+      "name": "SIGNOFF.md",
+      "bytes": 2892,
+      "sha256": "7a88baa0e1fdb43bbd94c95ab1c38de58ac22000850606b51e06d438cf2674e6"
+    }
+  ],
+  "rebindRule": "If the white-reference region or any minCodeDelta changes, contractFingerprint changes; palette.json (bound to the old fingerprint) fails verify against the new spec and must be rebuilt."
+}

@@ -1,0 +1,818 @@
+{
+  "reportVersion": 1,
+  "specName": "Shutter Study — REBIND DEMO contract (mutated white ROI + tighter code deltas)",
+  "specFingerprint": "3590fc4ac6e2754715751b10784e2541d1b0b9d4793f2c7a3c050dbc555207d1",
+  "paletteFingerprint": "3590fc4ac6e2754715751b10784e2541d1b0b9d4793f2c7a3c050dbc555207d1",
+  "sourceSha256": "4c907124437bfaf4610bbcd3bf3e1e8292abaedeeb530b599e74d28e0d0634cf",
+  "pngSha256": "1b18c7b07c5bd1065dd27fda88455f586b64c084ea29840ea8dfcd9e94557ab7",
+  "generatedBy": "quant/studio.mjs",
+  "verdict": "accepted",
+  "summary": {
+    "checksTotal": 13,
+    "checksPassed": 13,
+    "hardFailures": [],
+    "rulers": [
+      {
+        "id": "R1-strip-contrast",
+        "policy": "critical",
+        "status": "pass",
+        "requiredMinCodeDelta": 128,
+        "achievedCodeDelta": 247,
+        "marginCodes": 118.5
+      },
+      {
+        "id": "R2-near-code-edge",
+        "policy": "degradable",
+        "status": "pass",
+        "requiredMinCodeDelta": 14,
+        "achievedCodeDelta": 15,
+        "marginCodes": 1
+      }
+    ],
+    "degradedRulers": [],
+    "darkRows": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "edgeResults": [
+      {
+        "id": "near-code-bright-edge-r24x76-77-tighter",
+        "a": {
+          "x": 76,
+          "y": 24
+        },
+        "b": {
+          "x": 77,
+          "y": 24
+        },
+        "sourceE": [
+          0.666667,
+          0.661458
+        ],
+        "sourceDeltaE": 0.005208,
+        "codes": [
+          255,
+          240
+        ],
+        "codeDelta": 15,
+        "requiredMinCodeDelta": 10,
+        "orderingPreserved": true,
+        "status": "pass"
+      }
+    ],
+    "orderingAudit": {
+      "pairs": 9072,
+      "inversions": 0,
+      "equalCodePairs": 8297
+    }
+  },
+  "rulerResults": [
+    {
+      "id": "R1-strip-contrast",
+      "title": "Must-pass ruler: narrow strip vs dark flank (row 24 transect)",
+      "policy": "critical",
+      "hardGate": true,
+      "region": {
+        "x0": 70,
+        "y0": 24,
+        "x1": 82,
+        "y1": 24
+      },
+      "requiredMinCodeDelta": 128,
+      "sourceLowMeanE": 0.0026041666666666297,
+      "sourceHighMeanE": 0.6640625,
+      "sourceDeltaE": 0.6614583333333334,
+      "lowZoneCodes": [
+        0,
+        2
+      ],
+      "highZoneCodes": [
+        255,
+        240
+      ],
+      "lowMeanCode": 1,
+      "highMeanCode": 247.5,
+      "codeDelta": 246.5,
+      "achievedCodeDelta": 247,
+      "status": "pass",
+      "marginCodes": 118.5,
+      "evidence": {
+        "lowRegion": {
+          "x0": 70,
+          "y0": 24,
+          "x1": 71,
+          "y1": 24
+        },
+        "highRegion": {
+          "x0": 76,
+          "y0": 24,
+          "x1": 77,
+          "y1": 24
+        }
+      }
+    },
+    {
+      "id": "R2-near-code-edge",
+      "title": "Degradable ruler: adjacent near-code bright crest edge (row 24 x76/x77)",
+      "policy": "degradable",
+      "hardGate": false,
+      "region": {
+        "x0": 75,
+        "y0": 24,
+        "x1": 78,
+        "y1": 24
+      },
+      "requiredMinCodeDelta": 14,
+      "sourceLowMeanE": 0.661458333333333,
+      "sourceHighMeanE": 0.666666666666667,
+      "sourceDeltaE": 0.0052083333333339255,
+      "lowZoneCodes": [
+        240
+      ],
+      "highZoneCodes": [
+        255
+      ],
+      "lowMeanCode": 240,
+      "highMeanCode": 255,
+      "codeDelta": 15,
+      "achievedCodeDelta": 15,
+      "status": "pass",
+      "marginCodes": 1,
+      "evidence": {
+        "lowRegion": {
+          "x0": 77,
+          "y0": 24,
+          "x1": 77,
+          "y1": 24
+        },
+        "highRegion": {
+          "x0": 76,
+          "y0": 24,
+          "x1": 76,
+          "y1": 24
+        }
+      }
+    }
+  ],
+  "nativeLevelMap": [
+    {
+      "e": 0,
+      "code": 0,
+      "codes": [
+        0
+      ],
+      "count": 4264,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.005208,
+      "code": 2,
+      "codes": [
+        2
+      ],
+      "count": 16,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.020833,
+      "code": 8,
+      "codes": [
+        8
+      ],
+      "count": 15,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.046875,
+      "code": 17,
+      "codes": [
+        17
+      ],
+      "count": 16,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.083333,
+      "code": 30,
+      "codes": [
+        30
+      ],
+      "count": 17,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.125,
+      "code": 45,
+      "codes": [
+        45
+      ],
+      "count": 16,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.166667,
+      "code": 61,
+      "codes": [
+        61
+      ],
+      "count": 15,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.208333,
+      "code": 76,
+      "codes": [
+        76
+      ],
+      "count": 16,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.25,
+      "code": 91,
+      "codes": [
+        91
+      ],
+      "count": 17,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.291667,
+      "code": 106,
+      "codes": [
+        106
+      ],
+      "count": 16,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.333333,
+      "code": 121,
+      "codes": [
+        121
+      ],
+      "count": 16,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.375,
+      "code": 136,
+      "codes": [
+        136
+      ],
+      "count": 15,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.416667,
+      "code": 151,
+      "codes": [
+        151
+      ],
+      "count": 17,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.458333,
+      "code": 166,
+      "codes": [
+        166
+      ],
+      "count": 16,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.5,
+      "code": 181,
+      "codes": [
+        181
+      ],
+      "count": 16,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.541667,
+      "code": 197,
+      "codes": [
+        197
+      ],
+      "count": 15,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.583333,
+      "code": 212,
+      "codes": [
+        212
+      ],
+      "count": 17,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.619792,
+      "code": 225,
+      "codes": [
+        225
+      ],
+      "count": 16,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.645833,
+      "code": 234,
+      "codes": [
+        234
+      ],
+      "count": 16,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.661458,
+      "code": 240,
+      "codes": [
+        240
+      ],
+      "count": 16,
+      "codeConsistent": true
+    },
+    {
+      "e": 0.666667,
+      "code": 255,
+      "codes": [
+        255
+      ],
+      "count": 40,
+      "codeConsistent": true
+    }
+  ],
+  "featureResults": {
+    "narrowStrip": {
+      "status": "pass",
+      "row": 24,
+      "peakSourceExposure": 0.666667,
+      "coreMaxCode": 255,
+      "coreWidthPx": 3
+    },
+    "darkRows": {
+      "status": "pass",
+      "darkRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "count": 14
+    },
+    "edgePairs": [
+      {
+        "id": "near-code-bright-edge-r24x76-77-tighter",
+        "a": {
+          "x": 76,
+          "y": 24
+        },
+        "b": {
+          "x": 77,
+          "y": 24
+        },
+        "sourceE": [
+          0.666667,
+          0.661458
+        ],
+        "sourceDeltaE": 0.005208,
+        "codes": [
+          255,
+          240
+        ],
+        "codeDelta": 15,
+        "requiredMinCodeDelta": 10,
+        "orderingPreserved": true,
+        "status": "pass"
+      }
+    ]
+  },
+  "orderingAudit": {
+    "pairs": 9072,
+    "inversions": 0,
+    "equalCodePairs": 8297,
+    "examples": []
+  },
+  "checks": [
+    {
+      "id": "fingerprint-binding",
+      "label": "Palette is bound to this exact study contract (white ROI + delta requirements)",
+      "status": "pass",
+      "paletteFingerprint": "3590fc4ac6e2754715751b10784e2541d1b0b9d4793f2c7a3c050dbc555207d1",
+      "currentSpecFingerprint": "3590fc4ac6e2754715751b10784e2541d1b0b9d4793f2c7a3c050dbc555207d1",
+      "bound": true
+    },
+    {
+      "id": "source-evidence-hash",
+      "label": "Preserved Float64 linear field matches the engine source",
+      "status": "pass",
+      "paletteSourceSha256": "4c907124437bfaf4610bbcd3bf3e1e8292abaedeeb530b599e74d28e0d0634cf",
+      "engineSourceSha256": "4c907124437bfaf4610bbcd3bf3e1e8292abaedeeb530b599e74d28e0d0634cf"
+    },
+    {
+      "id": "png-dimensions-depth",
+      "label": "Delivered PNG is 96x48 8-bit grayscale",
+      "status": "pass",
+      "width": 96,
+      "height": 48
+    },
+    {
+      "id": "png-matches-designed-lut",
+      "label": "Every exported PNG code equals the designed LUT applied to the linear source",
+      "status": "pass",
+      "mismatchedPixels": 0,
+      "totalPixels": 4608
+    },
+    {
+      "id": "png-hash-recorded",
+      "label": "Palette/manifest record the exported PNG bytes",
+      "status": "pass",
+      "recorded": "1b18c7b07c5bd1065dd27fda88455f586b64c084ea29840ea8dfcd9e94557ab7",
+      "actual": "1b18c7b07c5bd1065dd27fda88455f586b64c084ea29840ea8dfcd9e94557ab7"
+    },
+    {
+      "id": "ruler:R1-strip-contrast",
+      "label": "R1-strip-contrast code-delta contract (critical)",
+      "status": "pass",
+      "required": 128,
+      "measuredCodeDelta": 246.5
+    },
+    {
+      "id": "ruler:R2-near-code-edge",
+      "label": "R2-near-code-edge code-delta contract (degradable)",
+      "status": "pass",
+      "required": 14,
+      "measuredCodeDelta": 15
+    },
+    {
+      "id": "feature:narrow-strip",
+      "label": "Same test piece shows the narrow bright strip with a bright 8-bit core",
+      "status": "pass",
+      "row": 24,
+      "peakSourceExposure": 0.666667,
+      "coreMaxCode": 255,
+      "coreWidthPx": 3,
+      "thresholds": {
+        "minPeakSourceExposure": 0.6,
+        "minCoreCode": 200,
+        "maxCoreWidthPx": 16
+      }
+    },
+    {
+      "id": "feature:dark-row",
+      "label": "At least 1 fully dark row(s) preserved as code 0",
+      "status": "pass",
+      "darkRows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "count": 14,
+      "designatedRows": [
+        0
+      ],
+      "designatedPresent": true
+    },
+    {
+      "id": "near-code-bright-edge-r24x76-77-tighter",
+      "label": "Adjacent near-code bright edge keeps source order and the specified code gap",
+      "status": "pass",
+      "a": {
+        "x": 76,
+        "y": 24
+      },
+      "b": {
+        "x": 77,
+        "y": 24
+      },
+      "sourceE": [
+        0.666667,
+        0.661458
+      ],
+      "sourceDeltaE": 0.005208,
+      "codes": [
+        255,
+        240
+      ],
+      "codeDelta": 15,
+      "requiredMinCodeDelta": 10,
+      "orderingPreserved": true
+    },
+    {
+      "id": "ordering:adjacent-pairs",
+      "label": "No adjacent-pair code inversion against the original linear exposure",
+      "status": "pass",
+      "adjacentPairs": 9072,
+      "inversions": 0,
+      "equalCodePairs": 8297,
+      "examples": []
+    },
+    {
+      "id": "ordering:native-levels",
+      "label": "All 21 native linear exposure levels keep ordered 8-bit codes",
+      "status": "pass",
+      "nativeLevels": 21,
+      "levelInversions": 0,
+      "mergedOrSharedCodes": 0,
+      "levelMap": [
+        {
+          "e": 0,
+          "code": 0,
+          "codes": [
+            0
+          ],
+          "count": 4264
+        },
+        {
+          "e": 0.005208,
+          "code": 2,
+          "codes": [
+            2
+          ],
+          "count": 16
+        },
+        {
+          "e": 0.020833,
+          "code": 8,
+          "codes": [
+            8
+          ],
+          "count": 15
+        },
+        {
+          "e": 0.046875,
+          "code": 17,
+          "codes": [
+            17
+          ],
+          "count": 16
+        },
+        {
+          "e": 0.083333,
+          "code": 30,
+          "codes": [
+            30
+          ],
+          "count": 17
+        },
+        {
+          "e": 0.125,
+          "code": 45,
+          "codes": [
+            45
+          ],
+          "count": 16
+        },
+        {
+          "e": 0.166667,
+          "code": 61,
+          "codes": [
+            61
+          ],
+          "count": 15
+        },
+        {
+          "e": 0.208333,
+          "code": 76,
+          "codes": [
+            76
+          ],
+          "count": 16
+        },
+        {
+          "e": 0.25,
+          "code": 91,
+          "codes": [
+            91
+          ],
+          "count": 17
+        },
+        {
+          "e": 0.291667,
+          "code": 106,
+          "codes": [
+            106
+          ],
+          "count": 16
+        },
+        {
+          "e": 0.333333,
+          "code": 121,
+          "codes": [
+            121
+          ],
+          "count": 16
+        },
+        {
+          "e": 0.375,
+          "code": 136,
+          "codes": [
+            136
+          ],
+          "count": 15
+        },
+        {
+          "e": 0.416667,
+          "code": 151,
+          "codes": [
+            151
+          ],
+          "count": 17
+        },
+        {
+          "e": 0.458333,
+          "code": 166,
+          "codes": [
+            166
+          ],
+          "count": 16
+        },
+        {
+          "e": 0.5,
+          "code": 181,
+          "codes": [
+            181
+          ],
+          "count": 16
+        },
+        {
+          "e": 0.541667,
+          "code": 197,
+          "codes": [
+            197
+          ],
+          "count": 15
+        },
+        {
+          "e": 0.583333,
+          "code": 212,
+          "codes": [
+            212
+          ],
+          "count": 17
+        },
+        {
+          "e": 0.619792,
+          "code": 225,
+          "codes": [
+            225
+          ],
+          "count": 16
+        },
+        {
+          "e": 0.645833,
+          "code": 234,
+          "codes": [
+            234
+          ],
+          "count": 16
+        },
+        {
+          "e": 0.661458,
+          "code": 240,
+          "codes": [
+            240
+          ],
+          "count": 16
+        },
+        {
+          "e": 0.666667,
+          "code": 255,
+          "codes": [
+            255
+          ],
+          "count": 40
+        }
+      ]
+    },
+    {
+      "id": "comparability:single-global-lut",
+      "label": "One global monotone LUT serves every region (no spatial remap)",
+      "status": "pass",
+      "thresholdReproductionMismatches": 0,
+      "regionLocalRemap": false
+    }
+  ],
+  "baselineComparison": {
+    "uniform-calibrated-linear": [
+      {
+        "id": "R1-strip-contrast",
+        "policy": "critical",
+        "required": 128,
+        "measuredCodeDelta": 253,
+        "met": true
+      },
+      {
+        "id": "R2-near-code-edge",
+        "policy": "degradable",
+        "required": 14,
+        "measuredCodeDelta": 2,
+        "met": false
+      },
+      {
+        "id": "near-code-bright-edge-r24x76-77-tighter",
+        "policy": "critical",
+        "required": 10,
+        "measuredCodeDelta": 2,
+        "met": false
+      }
+    ],
+    "native-app-round-255e": [
+      {
+        "id": "R1-strip-contrast",
+        "policy": "critical",
+        "required": 128,
+        "measuredCodeDelta": 169,
+        "met": true
+      },
+      {
+        "id": "R2-near-code-edge",
+        "policy": "degradable",
+        "required": 14,
+        "measuredCodeDelta": 1,
+        "met": false
+      },
+      {
+        "id": "near-code-bright-edge-r24x76-77-tighter",
+        "policy": "critical",
+        "required": 10,
+        "measuredCodeDelta": 1,
+        "met": false
+      }
+    ]
+  },
+  "contract": {
+    "whiteReference": {
+      "id": "white-crest-r24x75-76-MUTATED",
+      "note": "MUTATED white reference region (was x76-77): now the rising crest pixels x75 (e~0.6198) and x76 (e=0.6667); max statistic still anchors code 255 at 2/3 but the contract region/fingerprint changed.",
+      "region": {
+        "x0": 75,
+        "y0": 24,
+        "x1": 76,
+        "y1": 24
+      },
+      "statistic": "max",
+      "targetCode": 255
+    },
+    "blackReference": {
+      "id": "dark-row-r0",
+      "note": "Row 0 is fully dark: under the up scan it is the last-opened row (order 47, window 70.5–74.5 ms), after the bar exits the sensor around 50.7 ms. It anchors code 0 and is the required dark-row evidence.",
+      "region": {
+        "x0": 0,
+        "y0": 0,
+        "x1": 95,
+        "y1": 0
+      },
+      "statistic": "max",
+      "targetCode": 0
+    },
+    "rulers": [
+      {
+        "id": "R1-strip-contrast",
+        "policy": "critical",
+        "minCodeDelta": 128
+      },
+      {
+        "id": "R2-near-code-edge",
+        "policy": "degradable",
+        "minCodeDelta": 14
+      }
+    ]
+  }
+}

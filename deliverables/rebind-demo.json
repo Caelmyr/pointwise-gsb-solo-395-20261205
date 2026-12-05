@@ -1,0 +1,73 @@
+{
+  "kind": "palette-rebind-demo/v1",
+  "generatedBy": "quant/rebind-demo.mjs",
+  "mutations": [
+    {
+      "field": "whiteReference.region",
+      "from": {
+        "x0": 76,
+        "y0": 24,
+        "x1": 77,
+        "y1": 24
+      },
+      "to": {
+        "x0": 75,
+        "y0": 24,
+        "x1": 76,
+        "y1": 24
+      }
+    },
+    {
+      "field": "rulers[R2-near-code-edge].minCodeDelta",
+      "from": 8,
+      "to": 14
+    },
+    {
+      "field": "featureProbes.edgePairs[0].minCodeDelta",
+      "from": 6,
+      "to": 10
+    }
+  ],
+  "canonicalSpecFingerprint": "122b86b55487cb3a1551a2e6e14a87fb6531c4ccb597b8dfa149b5aeafdc5a76",
+  "mutatedSpecFingerprint": "3590fc4ac6e2754715751b10784e2541d1b0b9d4793f2c7a3c050dbc555207d1",
+  "fingerprintsDiffer": true,
+  "stalePaletteCheck": {
+    "command": "node quant/studio.mjs verify --spec quant/study-spec.rebind-demo.json --dir deliverables",
+    "resultCode": "fingerprint-mismatch",
+    "rejected": true,
+    "message": "STALE PALETTE / CONTRACT MISMATCH:\n  spec (/workspace/quant/study-spec.rebind-demo.json) fingerprint  3590fc4ac6e2754715751b10784e2541d1b0b9d4793f2c7a3c050dbc555207d1\n  palette (/workspace/deliverables/palette.json) bound to 122b86b55487cb3a1551a2e6e14a87fb6531c4ccb597b8dfa149b5aeafdc5a76\nThe white-reference region or a code-delta requirement changed (or the palette came from another spec).\nThe old palette must NOT sign this image. Rebuild with: node quant/studio.mjs build --spec <new-spec> --out <dir>",
+    "exitCodeWouldBe": 3
+  },
+  "rebuiltForMutatedContract": {
+    "dir": "deliverables/rebind-alt",
+    "verdict": "accepted",
+    "newPaletteFingerprint": "3590fc4ac6e2754715751b10784e2541d1b0b9d4793f2c7a3c050dbc555207d1",
+    "verifyOk": true,
+    "verifyCode": "accepted",
+    "rulers": [
+      {
+        "id": "R1-strip-contrast",
+        "policy": "critical",
+        "status": "pass",
+        "required": 128,
+        "achieved": 247
+      },
+      {
+        "id": "R2-near-code-edge",
+        "policy": "degradable",
+        "status": "pass",
+        "required": 14,
+        "achieved": 15
+      }
+    ],
+    "edgePairs": [
+      {
+        "id": "near-code-bright-edge-r24x76-77-tighter",
+        "status": "pass",
+        "codeDelta": 15,
+        "required": 10
+      }
+    ]
+  },
+  "conclusion": "PASS: the old palette is rejected for the mutated contract; the rebuilt palette is bound to the new fingerprint and signs the new image."
+}

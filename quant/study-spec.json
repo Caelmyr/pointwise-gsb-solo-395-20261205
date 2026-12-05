@@ -1,0 +1,102 @@
+{
+  "specVersion": 1,
+  "name": "Shutter Study — brightness-comparable 8-bit export (contract 395-10)",
+  "description": "One frame of the same moving calibration bar shipped with the workbench (left=20 px, speed=+1.5 px/ms, bar width=4 px). Readout is bottom-to-top rolling with 4 ms exposure and 1.5 ms row interval; the row-time spread places 14 top rows after the bar has left the sensor (dark rows) while rows 15..47 carry a narrow motion-integrated bright strip. The designated white reference is the crest of the row-24 strip; R1 is the must-pass strip-contrast ruler; R2 is the degradable adjacent near-code bright-edge ruler.",
+  "capture": {
+    "mode": "up",
+    "exposure": 4,
+    "stride": 1.5,
+    "start": 0,
+    "left": 20,
+    "speed": 1.5,
+    "barWidth": 4
+  },
+  "whiteReference": {
+    "id": "white-crest-r24x76-77",
+    "note": "Designated white reference: the two crest pixels of the narrow strip on row 24 (linear exposures ~0.6667 and ~0.6615; the moving bar never reaches unit linear exposure because motion smears its light across the 4 ms gate). The max statistic is the reference white level mapped to code 255.",
+    "region": {"x0": 76, "y0": 24, "x1": 77, "y1": 24},
+    "statistic": "max",
+    "targetCode": 255
+  },
+  "blackReference": {
+    "id": "dark-row-r0",
+    "note": "Row 0 is fully dark: under the up scan it is the last-opened row (order 47, window 70.5–74.5 ms), after the bar exits the sensor around 50.7 ms. It anchors code 0 and is the required dark-row evidence.",
+    "region": {"x0": 0, "y0": 0, "x1": 95, "y1": 0},
+    "statistic": "max",
+    "targetCode": 0
+  },
+  "rulers": [
+    {
+      "id": "R1-strip-contrast",
+      "title": "Must-pass ruler: narrow strip vs dark flank (row 24 transect)",
+      "policy": "critical",
+      "region": {"x0": 70, "y0": 24, "x1": 82, "y1": 24},
+      "probes": {
+        "low": {"id": "flank-dark", "region": {"x0": 70, "y0": 24, "x1": 71, "y1": 24}, "statistic": "mean"},
+        "high": {"id": "strip-crest", "region": {"x0": 76, "y0": 24, "x1": 77, "y1": 24}, "statistic": "mean"}
+      },
+      "minCodeDelta": 128,
+      "measure": "difference of mean 8-bit codes between the high and low probe zones",
+      "hardGate": true
+    },
+    {
+      "id": "R2-near-code-edge",
+      "title": "Degradable ruler: adjacent near-code bright crest edge (row 24 x76/x77)",
+      "policy": "degradable",
+      "region": {"x0": 75, "y0": 24, "x1": 78, "y1": 24},
+      "probes": {
+        "low": {"id": "crest-shoulder-x77", "region": {"x0": 77, "y0": 24, "x1": 77, "y1": 24}, "statistic": "mean"},
+        "high": {"id": "crest-peak-x76", "region": {"x0": 76, "y0": 24, "x1": 76, "y1": 24}, "statistic": "mean"}
+      },
+      "minCodeDelta": 8,
+      "measure": "absolute code difference between the two adjacent crest pixels; uniform linear calibration resolves their ~0.0052 exposure gap to only ~2 codes, so contrast-aware allocation is required",
+      "hardGate": false,
+      "degradationAllowed": true
+    }
+  ],
+  "featureProbes": {
+    "narrowStrip": {
+      "id": "narrow-bright-strip-r24",
+      "row": 24,
+      "transect": {"x0": 70, "x1": 82},
+      "coreRegion": {"x0": 75, "y0": 24, "x1": 77, "y1": 24},
+      "minPeakSourceExposure": 0.6,
+      "minCoreCode": 200,
+      "maxCoreWidthPx": 16
+    },
+    "darkRows": {
+      "id": "at-least-one-dark-row",
+      "minCount": 1,
+      "designatedRows": [0],
+      "maxSourceExposure": 1e-9,
+      "maxDeliveredCode": 0
+    },
+    "edgePairs": [
+      {
+        "id": "near-code-bright-edge-r24x76-77",
+        "a": {"x": 76, "y": 24},
+        "b": {"x": 77, "y": 24},
+        "minCodeDelta": 6,
+        "requireSourceOrdering": true,
+        "note": "Adjacent pixels on the bright crest whose linear exposures differ by only ~0.0052; the export must keep them ordered and separated by at least 6 codes."
+      }
+    ]
+  },
+  "quantization": {
+    "design": "contrast-allocated-monotone-pl-v1",
+    "delivery": "8-bit grayscale PNG, color type 0, bit depth 8, 96x48",
+    "globalMapping": true,
+    "regionLocalRemap": false,
+    "codeCount": 256,
+    "allocation": "exposure-segment code budgets with contracted-contrast floors and measured-gap repair",
+    "baselineComparisons": ["native-app-round-255e", "uniform-calibrated-linear"]
+  },
+  "acceptance": {
+    "orderingAudit": true,
+    "requireZeroAdjacentInversions": true,
+    "integrityChecks": ["source-f64-sha256", "palette-fingerprint", "png-codes-match-lut", "png-sha256"],
+    "criticalRulers": ["R1-strip-contrast"],
+    "degradableRulers": ["R2-near-code-edge"],
+    "softFailureVerdict": "accepted-with-degradation"
+  }
+}

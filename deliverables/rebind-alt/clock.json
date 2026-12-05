@@ -1,0 +1,400 @@
+{
+  "kind": "shutter-study-row-clock-evidence/v1",
+  "capture": {
+    "mode": "up",
+    "exposure": 4,
+    "stride": 1.5,
+    "start": 0,
+    "left": 20,
+    "speed": 1.5,
+    "barWidth": 4
+  },
+  "mode": "up",
+  "note": "Per-row exposure gate windows reproduced by src/timing.mjs rowWindow. order is the readout order index (down: row; up: 47-row; global: 0).",
+  "clock": [
+    {
+      "row": 0,
+      "order": 47,
+      "mode": "up",
+      "startMs": 70.5,
+      "endMs": 74.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 1,
+      "order": 46,
+      "mode": "up",
+      "startMs": 69,
+      "endMs": 73,
+      "exposureMs": 4
+    },
+    {
+      "row": 2,
+      "order": 45,
+      "mode": "up",
+      "startMs": 67.5,
+      "endMs": 71.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 3,
+      "order": 44,
+      "mode": "up",
+      "startMs": 66,
+      "endMs": 70,
+      "exposureMs": 4
+    },
+    {
+      "row": 4,
+      "order": 43,
+      "mode": "up",
+      "startMs": 64.5,
+      "endMs": 68.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 5,
+      "order": 42,
+      "mode": "up",
+      "startMs": 63,
+      "endMs": 67,
+      "exposureMs": 4
+    },
+    {
+      "row": 6,
+      "order": 41,
+      "mode": "up",
+      "startMs": 61.5,
+      "endMs": 65.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 7,
+      "order": 40,
+      "mode": "up",
+      "startMs": 60,
+      "endMs": 64,
+      "exposureMs": 4
+    },
+    {
+      "row": 8,
+      "order": 39,
+      "mode": "up",
+      "startMs": 58.5,
+      "endMs": 62.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 9,
+      "order": 38,
+      "mode": "up",
+      "startMs": 57,
+      "endMs": 61,
+      "exposureMs": 4
+    },
+    {
+      "row": 10,
+      "order": 37,
+      "mode": "up",
+      "startMs": 55.5,
+      "endMs": 59.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 11,
+      "order": 36,
+      "mode": "up",
+      "startMs": 54,
+      "endMs": 58,
+      "exposureMs": 4
+    },
+    {
+      "row": 12,
+      "order": 35,
+      "mode": "up",
+      "startMs": 52.5,
+      "endMs": 56.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 13,
+      "order": 34,
+      "mode": "up",
+      "startMs": 51,
+      "endMs": 55,
+      "exposureMs": 4
+    },
+    {
+      "row": 14,
+      "order": 33,
+      "mode": "up",
+      "startMs": 49.5,
+      "endMs": 53.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 15,
+      "order": 32,
+      "mode": "up",
+      "startMs": 48,
+      "endMs": 52,
+      "exposureMs": 4
+    },
+    {
+      "row": 16,
+      "order": 31,
+      "mode": "up",
+      "startMs": 46.5,
+      "endMs": 50.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 17,
+      "order": 30,
+      "mode": "up",
+      "startMs": 45,
+      "endMs": 49,
+      "exposureMs": 4
+    },
+    {
+      "row": 18,
+      "order": 29,
+      "mode": "up",
+      "startMs": 43.5,
+      "endMs": 47.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 19,
+      "order": 28,
+      "mode": "up",
+      "startMs": 42,
+      "endMs": 46,
+      "exposureMs": 4
+    },
+    {
+      "row": 20,
+      "order": 27,
+      "mode": "up",
+      "startMs": 40.5,
+      "endMs": 44.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 21,
+      "order": 26,
+      "mode": "up",
+      "startMs": 39,
+      "endMs": 43,
+      "exposureMs": 4
+    },
+    {
+      "row": 22,
+      "order": 25,
+      "mode": "up",
+      "startMs": 37.5,
+      "endMs": 41.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 23,
+      "order": 24,
+      "mode": "up",
+      "startMs": 36,
+      "endMs": 40,
+      "exposureMs": 4
+    },
+    {
+      "row": 24,
+      "order": 23,
+      "mode": "up",
+      "startMs": 34.5,
+      "endMs": 38.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 25,
+      "order": 22,
+      "mode": "up",
+      "startMs": 33,
+      "endMs": 37,
+      "exposureMs": 4
+    },
+    {
+      "row": 26,
+      "order": 21,
+      "mode": "up",
+      "startMs": 31.5,
+      "endMs": 35.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 27,
+      "order": 20,
+      "mode": "up",
+      "startMs": 30,
+      "endMs": 34,
+      "exposureMs": 4
+    },
+    {
+      "row": 28,
+      "order": 19,
+      "mode": "up",
+      "startMs": 28.5,
+      "endMs": 32.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 29,
+      "order": 18,
+      "mode": "up",
+      "startMs": 27,
+      "endMs": 31,
+      "exposureMs": 4
+    },
+    {
+      "row": 30,
+      "order": 17,
+      "mode": "up",
+      "startMs": 25.5,
+      "endMs": 29.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 31,
+      "order": 16,
+      "mode": "up",
+      "startMs": 24,
+      "endMs": 28,
+      "exposureMs": 4
+    },
+    {
+      "row": 32,
+      "order": 15,
+      "mode": "up",
+      "startMs": 22.5,
+      "endMs": 26.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 33,
+      "order": 14,
+      "mode": "up",
+      "startMs": 21,
+      "endMs": 25,
+      "exposureMs": 4
+    },
+    {
+      "row": 34,
+      "order": 13,
+      "mode": "up",
+      "startMs": 19.5,
+      "endMs": 23.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 35,
+      "order": 12,
+      "mode": "up",
+      "startMs": 18,
+      "endMs": 22,
+      "exposureMs": 4
+    },
+    {
+      "row": 36,
+      "order": 11,
+      "mode": "up",
+      "startMs": 16.5,
+      "endMs": 20.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 37,
+      "order": 10,
+      "mode": "up",
+      "startMs": 15,
+      "endMs": 19,
+      "exposureMs": 4
+    },
+    {
+      "row": 38,
+      "order": 9,
+      "mode": "up",
+      "startMs": 13.5,
+      "endMs": 17.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 39,
+      "order": 8,
+      "mode": "up",
+      "startMs": 12,
+      "endMs": 16,
+      "exposureMs": 4
+    },
+    {
+      "row": 40,
+      "order": 7,
+      "mode": "up",
+      "startMs": 10.5,
+      "endMs": 14.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 41,
+      "order": 6,
+      "mode": "up",
+      "startMs": 9,
+      "endMs": 13,
+      "exposureMs": 4
+    },
+    {
+      "row": 42,
+      "order": 5,
+      "mode": "up",
+      "startMs": 7.5,
+      "endMs": 11.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 43,
+      "order": 4,
+      "mode": "up",
+      "startMs": 6,
+      "endMs": 10,
+      "exposureMs": 4
+    },
+    {
+      "row": 44,
+      "order": 3,
+      "mode": "up",
+      "startMs": 4.5,
+      "endMs": 8.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 45,
+      "order": 2,
+      "mode": "up",
+      "startMs": 3,
+      "endMs": 7,
+      "exposureMs": 4
+    },
+    {
+      "row": 46,
+      "order": 1,
+      "mode": "up",
+      "startMs": 1.5,
+      "endMs": 5.5,
+      "exposureMs": 4
+    },
+    {
+      "row": 47,
+      "order": 0,
+      "mode": "up",
+      "startMs": 0,
+      "endMs": 4,
+      "exposureMs": 4
+    }
+  ]
+}
